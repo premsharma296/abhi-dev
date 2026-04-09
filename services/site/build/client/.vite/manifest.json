@@ -1,0 +1,2924 @@
+{
+  "__layout-Cq-rYOmj.js": {
+    "file": "assets/_layout-Cq-rYOmj.js",
+    "name": "_layout",
+    "imports": [
+      "_button-Afykt1z-.js",
+      "_grid-Bsvu4qfo.js",
+      "_icons-M5kjgFpC.js",
+      "_podcast-subs-C0RheH6V.js",
+      "_root-DlWt0BM5.js",
+      "_hero-section-BMV7UOik.js",
+      "_spacer-CSktuGpg.js",
+      "_typography-DDpAXXrz.js",
+      "_external-links-C48RBC53.js",
+      "_images-re7rojUo.js",
+      "_blog.server-B6K4ppE_.js",
+      "_misc-FrBARr7d.js",
+      "_seo-4BdTaTzS.js",
+      "app/utils/timing.server.ts",
+      "app/utils/transistor.server.ts"
+    ]
+  },
+  "_abort-utils.server-Bx3f6jnJ.js": {
+    "file": "assets/abort-utils.server-Bx3f6jnJ.js",
+    "name": "abort-utils.server"
+  },
+  "_actions.server-CjqzVMgA.js": {
+    "file": "assets/actions.server-CjqzVMgA.js",
+    "name": "actions.server",
+    "imports": [
+      "_misc-FrBARr7d.js"
+    ]
+  },
+  "_arrow-button-DdRHDpj_.js": {
+    "file": "assets/arrow-button-DdRHDpj_.js",
+    "name": "arrow-button",
+    "imports": [
+      "_icons-M5kjgFpC.js",
+      "_typography-DDpAXXrz.js"
+    ]
+  },
+  "_blog.server-B6K4ppE_.js": {
+    "file": "assets/blog.server-B6K4ppE_.js",
+    "name": "blog.server",
+    "imports": [
+      "_cache.server-2JABZFe3.js",
+      "app/utils/client.server.ts",
+      "_discord.server-C7ZLZFlA.js",
+      "app/utils/env.server.ts",
+      "_mdx.server-VXH_XE_2.js",
+      "_misc-FrBARr7d.js",
+      "app/utils/prisma.server.ts",
+      "app/utils/session.server.ts",
+      "_root-DlWt0BM5.js",
+      "app/utils/timing.server.ts"
+    ]
+  },
+  "_button-Afykt1z-.js": {
+    "file": "assets/button-Afykt1z-.js",
+    "name": "button",
+    "imports": [
+      "_misc-react-C2uRIOc8.js"
+    ]
+  },
+  "_cache.server-2JABZFe3.js": {
+    "file": "assets/cache.server-2JABZFe3.js",
+    "name": "cache.server",
+    "imports": [
+      "app/utils/env.server.ts",
+      "app/utils/session.server.ts",
+      "app/utils/timing.server.ts"
+    ]
+  },
+  "_call-kent-BLqBomXF.js": {
+    "file": "assets/call-kent-BLqBomXF.js",
+    "name": "call-kent",
+    "imports": [
+      "_images-re7rojUo.js",
+      "_misc-FrBARr7d.js"
+    ]
+  },
+  "_call-kent-caller-transcript.server-C2vltZ53.js": {
+    "file": "assets/call-kent-caller-transcript.server-C2vltZ53.js",
+    "name": "call-kent-caller-transcript.server",
+    "imports": [
+      "app/utils/call-kent-audio-storage.server.ts",
+      "_cloudflare-ai-utils.server-Cz-KPybL.js",
+      "app/utils/env.server.ts",
+      "_misc-FrBARr7d.js",
+      "app/utils/prisma.server.ts"
+    ]
+  },
+  "_character-countdown-D-g85829.js": {
+    "file": "assets/character-countdown-D-g85829.js",
+    "name": "character-countdown"
+  },
+  "_chats-with-kent-CLFQh3Ye.js": {
+    "file": "assets/chats-with-kent-CLFQh3Ye.js",
+    "name": "chats-with-kent"
+  },
+  "_cloudflare-ai-utils.server-Cz-KPybL.js": {
+    "file": "assets/cloudflare-ai-utils.server-Cz-KPybL.js",
+    "name": "cloudflare-ai-utils.server",
+    "imports": [
+      "app/utils/env.server.ts"
+    ]
+  },
+  "_cloudinary-video-CwoAhjR_.js": {
+    "file": "assets/cloudinary-video-CwoAhjR_.js",
+    "name": "cloudinary-video"
+  },
+  "_course-card-BJ7lfH9a.js": {
+    "file": "assets/course-card-BJ7lfH9a.js",
+    "name": "course-card",
+    "imports": [
+      "_images-re7rojUo.js",
+      "_theme-D1p3-T7X.js",
+      "_icons-M5kjgFpC.js"
+    ]
+  },
+  "_course-section-CxtcjUTe.js": {
+    "file": "assets/course-section-CxtcjUTe.js",
+    "name": "course-section",
+    "imports": [
+      "_images-re7rojUo.js",
+      "_course-card-BJ7lfH9a.js",
+      "_grid-Bsvu4qfo.js",
+      "_header-section-DFZoJrvW.js"
+    ]
+  },
+  "_credits.server-Cu16pgE4.js": {
+    "file": "assets/credits.server-Cu16pgE4.js",
+    "name": "credits.server",
+    "imports": [
+      "_cache.server-2JABZFe3.js",
+      "_github.server-CiCPbhra.js",
+      "_misc-FrBARr7d.js"
+    ]
+  },
+  "_discord.server-C7ZLZFlA.js": {
+    "file": "assets/discord.server-C7ZLZFlA.js",
+    "name": "discord.server",
+    "imports": [
+      "app/utils/env.server.ts",
+      "_misc-FrBARr7d.js",
+      "app/utils/prisma.server.ts"
+    ]
+  },
+  "_draft-audio-response.server-nFhjH29b.js": {
+    "file": "assets/draft-audio-response.server-nFhjH29b.js",
+    "name": "draft-audio-response.server",
+    "imports": [
+      "app/utils/call-kent-audio-storage.server.ts"
+    ]
+  },
+  "_error-boundary-DKep_1bW.js": {
+    "file": "assets/error-boundary-DKep_1bW.js",
+    "name": "error-boundary",
+    "imports": [
+      "_misc-react-C2uRIOc8.js",
+      "_misc-FrBARr7d.js"
+    ]
+  },
+  "_external-links-C48RBC53.js": {
+    "file": "assets/external-links-C48RBC53.js",
+    "name": "external-links"
+  },
+  "_favorite-k_MShDQQ.js": {
+    "file": "assets/favorite-k_MShDQQ.js",
+    "name": "favorite",
+    "imports": [
+      "_icons-M5kjgFpC.js",
+      "_misc-FrBARr7d.js",
+      "_root-DlWt0BM5.js"
+    ],
+    "dynamicImports": [
+      "app/utils/prisma.server.ts",
+      "app/utils/litefs-js.server.ts",
+      "app/utils/session.server.ts"
+    ]
+  },
+  "_feature-card-BVbTeXh_.js": {
+    "file": "assets/feature-card-BVbTeXh_.js",
+    "name": "feature-card"
+  },
+  "_featured-section-DrxtSDSM.js": {
+    "file": "assets/featured-section-DrxtSDSM.js",
+    "name": "featured-section",
+    "imports": [
+      "_images-re7rojUo.js",
+      "_arrow-button-DdRHDpj_.js",
+      "_root-DlWt0BM5.js",
+      "_grid-Bsvu4qfo.js",
+      "_typography-DDpAXXrz.js"
+    ]
+  },
+  "_fetch-with-timeout.server-BL1zZ7UJ.js": {
+    "file": "assets/fetch-with-timeout.server-BL1zZ7UJ.js",
+    "name": "fetch-with-timeout.server"
+  },
+  "_form-elements-D3OfaKUp.js": {
+    "file": "assets/form-elements-D3OfaKUp.js",
+    "name": "form-elements"
+  },
+  "_fullscreen-yt-embed-W7rSb4jy.js": {
+    "file": "assets/fullscreen-yt-embed-W7rSb4jy.js",
+    "name": "fullscreen-yt-embed",
+    "imports": [
+      "_icons-M5kjgFpC.js"
+    ]
+  },
+  "_github.server-CiCPbhra.js": {
+    "file": "assets/github.server-CiCPbhra.js",
+    "name": "github.server",
+    "imports": [
+      "app/utils/env.server.ts"
+    ]
+  },
+  "_grid-Bsvu4qfo.js": {
+    "file": "assets/grid-Bsvu4qfo.js",
+    "name": "grid"
+  },
+  "_header-section-DFZoJrvW.js": {
+    "file": "assets/header-section-DFZoJrvW.js",
+    "name": "header-section",
+    "imports": [
+      "_arrow-button-DdRHDpj_.js",
+      "_grid-Bsvu4qfo.js",
+      "_typography-DDpAXXrz.js"
+    ]
+  },
+  "_hero-section-BMV7UOik.js": {
+    "file": "assets/hero-section-BMV7UOik.js",
+    "name": "hero-section",
+    "imports": [
+      "_images-re7rojUo.js",
+      "_arrow-button-DdRHDpj_.js",
+      "_grid-Bsvu4qfo.js",
+      "_typography-DDpAXXrz.js"
+    ]
+  },
+  "_icons-M5kjgFpC.js": {
+    "file": "assets/icons-M5kjgFpC.js",
+    "name": "icons"
+  },
+  "_images-re7rojUo.js": {
+    "file": "assets/images-re7rojUo.js",
+    "name": "images",
+    "imports": [
+      "_misc-FrBARr7d.js"
+    ]
+  },
+  "_kit.server-DZL11c9X.js": {
+    "file": "assets/kit.server-DZL11c9X.js",
+    "name": "kit.server",
+    "imports": [
+      "app/utils/env.server.ts"
+    ]
+  },
+  "_listify-DooNzvOm.js": {
+    "file": "assets/listify-DooNzvOm.js",
+    "name": "listify"
+  },
+  "_mark-as-read-B1_Hi1Np.js": {
+    "file": "assets/mark-as-read-B1_Hi1Np.js",
+    "name": "mark-as-read",
+    "imports": [
+      "_blog.server-B6K4ppE_.js",
+      "app/utils/client.server.ts",
+      "app/utils/prisma.server.ts",
+      "app/utils/session.server.ts"
+    ]
+  },
+  "_markdown.server-j4UBNgbo.js": {
+    "file": "assets/markdown.server-j4UBNgbo.js",
+    "name": "markdown.server"
+  },
+  "_mdx.server-VXH_XE_2.js": {
+    "file": "assets/mdx.server-VXH_XE_2.js",
+    "name": "mdx.server",
+    "imports": [
+      "_cache.server-2JABZFe3.js",
+      "app/utils/env.server.ts",
+      "_fetch-with-timeout.server-BL1zZ7UJ.js",
+      "_misc-FrBARr7d.js",
+      "_github.server-CiCPbhra.js",
+      "_markdown.server-j4UBNgbo.js"
+    ]
+  },
+  "_misc-FrBARr7d.js": {
+    "file": "assets/misc-FrBARr7d.js",
+    "name": "misc"
+  },
+  "_misc-react-C2uRIOc8.js": {
+    "file": "assets/misc-react-C2uRIOc8.js",
+    "name": "misc-react",
+    "imports": [
+      "_images-re7rojUo.js",
+      "_misc-FrBARr7d.js"
+    ]
+  },
+  "_onboarding-DgSLVzAX.js": {
+    "file": "assets/onboarding-DgSLVzAX.js",
+    "name": "onboarding",
+    "imports": [
+      "_images-re7rojUo.js"
+    ]
+  },
+  "_password-reset.server-CRP-odIG.js": {
+    "file": "assets/password-reset.server-CRP-odIG.js",
+    "name": "password-reset.server",
+    "imports": [
+      "_misc-FrBARr7d.js",
+      "app/utils/prisma.server.ts",
+      "_send-email.server-CJcSkZNj.js",
+      "_verification.server-Bj16Ic_9.js"
+    ]
+  },
+  "_password.server-trgexp8K.js": {
+    "file": "assets/password.server-trgexp8K.js",
+    "name": "password.server",
+    "imports": [
+      "_fetch-with-timeout.server-BL1zZ7UJ.js"
+    ]
+  },
+  "_podcast-subs-C0RheH6V.js": {
+    "file": "assets/podcast-subs-C0RheH6V.js",
+    "name": "podcast-subs",
+    "imports": [
+      "_icons-M5kjgFpC.js"
+    ]
+  },
+  "_problem-solution-section-pmW6rhro.js": {
+    "file": "assets/problem-solution-section-pmW6rhro.js",
+    "name": "problem-solution-section",
+    "imports": [
+      "_images-re7rojUo.js",
+      "_arrow-button-DdRHDpj_.js",
+      "_grid-Bsvu4qfo.js",
+      "_typography-DDpAXXrz.js",
+      "_icons-M5kjgFpC.js",
+      "_fullscreen-yt-embed-W7rSb4jy.js",
+      "_misc-FrBARr7d.js"
+    ]
+  },
+  "_promotification-v5y-pxqh.js": {
+    "file": "assets/promotification-v5y-pxqh.js",
+    "name": "promotification",
+    "imports": [
+      "_button-Afykt1z-.js",
+      "_icons-M5kjgFpC.js"
+    ]
+  },
+  "_recording-form-ByRzRVVj.js": {
+    "file": "assets/recording-form-ByRzRVVj.js",
+    "name": "recording-form",
+    "imports": [
+      "_misc-FrBARr7d.js",
+      "_button-Afykt1z-.js",
+      "_icons-M5kjgFpC.js",
+      "_tag-Bs3TtQGk.js",
+      "_typography-DDpAXXrz.js",
+      "_call-kent-BLqBomXF.js",
+      "_misc-react-C2uRIOc8.js",
+      "_character-countdown-D-g85829.js",
+      "_form-elements-D3OfaKUp.js",
+      "_root-DlWt0BM5.js"
+    ]
+  },
+  "_refresh-cache-LQONPSFF.js": {
+    "file": "assets/refresh-cache-LQONPSFF.js",
+    "name": "refresh-cache",
+    "imports": [
+      "_cache.server-2JABZFe3.js",
+      "_credits.server-Cu16pgE4.js",
+      "app/utils/env.server.ts",
+      "_mdx.server-VXH_XE_2.js",
+      "_resume.server-BRNf3SP6.js",
+      "_talks.server-BPtXW1Vn.js",
+      "_testimonials.server-C1q15ty0.js"
+    ]
+  },
+  "_resume.server-BRNf3SP6.js": {
+    "file": "assets/resume.server-BRNf3SP6.js",
+    "name": "resume.server",
+    "imports": [
+      "_cache.server-2JABZFe3.js",
+      "_github.server-CiCPbhra.js"
+    ]
+  },
+  "_root-DlWt0BM5.js": {
+    "file": "assets/root-DlWt0BM5.js",
+    "name": "root",
+    "imports": [
+      "_misc-react-C2uRIOc8.js",
+      "_icons-M5kjgFpC.js",
+      "_typography-DDpAXXrz.js",
+      "_arrow-button-DdRHDpj_.js",
+      "_button-Afykt1z-.js",
+      "_misc-FrBARr7d.js",
+      "_grid-Bsvu4qfo.js",
+      "_cloudinary-video-CwoAhjR_.js",
+      "_images-re7rojUo.js",
+      "_theme-D1p3-T7X.js",
+      "_form-elements-D3OfaKUp.js",
+      "_external-links-C48RBC53.js",
+      "_promotification-v5y-pxqh.js",
+      "_spacer-CSktuGpg.js",
+      "_seo-4BdTaTzS.js",
+      "_header-section-DFZoJrvW.js",
+      "_hero-section-BMV7UOik.js"
+    ],
+    "dynamicImports": [
+      "app/utils/session.server.ts",
+      "app/utils/client.server.ts",
+      "app/utils/login.server.ts",
+      "app/utils/podcast-latest-season.server.ts",
+      "app/utils/user-info.server.ts",
+      "app/utils/theme.server.ts",
+      "app/utils/timing.server.ts",
+      "app/utils/env.server.ts",
+      "app/utils/litefs-js.server.ts"
+    ],
+    "css": [
+      "assets/root-DatabwZU.css"
+    ],
+    "assets": [
+      "assets/app-BN3acEuW.css",
+      "assets/no-script-MBRsV9LZ.css",
+      "assets/prose-Co_yTA1P.css",
+      "assets/tailwind-CM_3flgg.css",
+      "assets/vendors-6xrzUfLb.css"
+    ]
+  },
+  "_search.server-Ch2syzfw.js": {
+    "file": "assets/search.server-Ch2syzfw.js",
+    "name": "search.server",
+    "imports": [
+      "_cache.server-2JABZFe3.js",
+      "app/utils/env.server.ts",
+      "_images-re7rojUo.js"
+    ]
+  },
+  "_send-email.server-CJcSkZNj.js": {
+    "file": "assets/send-email.server-CJcSkZNj.js",
+    "name": "send-email.server",
+    "imports": [
+      "_images-re7rojUo.js",
+      "app/utils/env.server.ts",
+      "_markdown.server-j4UBNgbo.js",
+      "_misc-FrBARr7d.js"
+    ]
+  },
+  "_seo-4BdTaTzS.js": {
+    "file": "assets/seo-4BdTaTzS.js",
+    "name": "seo",
+    "imports": [
+      "_images-re7rojUo.js"
+    ]
+  },
+  "_spacer-CSktuGpg.js": {
+    "file": "assets/spacer-CSktuGpg.js",
+    "name": "spacer"
+  },
+  "_tag-Bs3TtQGk.js": {
+    "file": "assets/tag-Bs3TtQGk.js",
+    "name": "tag"
+  },
+  "_talks.server-BPtXW1Vn.js": {
+    "file": "assets/talks.server-BPtXW1Vn.js",
+    "name": "talks.server",
+    "imports": [
+      "_cache.server-2JABZFe3.js",
+      "_github.server-CiCPbhra.js",
+      "_markdown.server-j4UBNgbo.js",
+      "_misc-FrBARr7d.js"
+    ]
+  },
+  "_team-stats-LjgwO2p_.js": {
+    "file": "assets/team-stats-LjgwO2p_.js",
+    "name": "team-stats",
+    "imports": [
+      "_images-re7rojUo.js",
+      "_misc-FrBARr7d.js",
+      "_root-DlWt0BM5.js"
+    ]
+  },
+  "_testimonial-card-C7C0WPVk.js": {
+    "file": "assets/testimonial-card-C7C0WPVk.js",
+    "name": "testimonial-card",
+    "imports": [
+      "_images-re7rojUo.js"
+    ]
+  },
+  "_testimonial-section-Dlqa73yc.js": {
+    "file": "assets/testimonial-section-Dlqa73yc.js",
+    "name": "testimonial-section",
+    "imports": [
+      "_arrow-button-DdRHDpj_.js",
+      "_typography-DDpAXXrz.js",
+      "_testimonial-card-C7C0WPVk.js"
+    ]
+  },
+  "_testimonials.server-C1q15ty0.js": {
+    "file": "assets/testimonials.server-C1q15ty0.js",
+    "name": "testimonials.server",
+    "imports": [
+      "_cache.server-2JABZFe3.js",
+      "_github.server-CiCPbhra.js",
+      "_markdown.server-j4UBNgbo.js",
+      "_misc-FrBARr7d.js"
+    ]
+  },
+  "_text-to-speech-Br17YJhq.js": {
+    "file": "assets/text-to-speech-Br17YJhq.js",
+    "name": "text-to-speech",
+    "imports": [
+      "_button-Afykt1z-.js",
+      "_character-countdown-D-g85829.js",
+      "_form-elements-D3OfaKUp.js",
+      "_typography-DDpAXXrz.js",
+      "_cloudflare-ai-utils.server-Cz-KPybL.js",
+      "app/utils/env.server.ts",
+      "app/utils/session.server.ts"
+    ]
+  },
+  "_theme-D1p3-T7X.js": {
+    "file": "assets/theme-D1p3-T7X.js",
+    "name": "theme"
+  },
+  "_typography-DDpAXXrz.js": {
+    "file": "assets/typography-DDpAXXrz.js",
+    "name": "typography"
+  },
+  "_verification.server-Bj16Ic_9.js": {
+    "file": "assets/verification.server-Bj16Ic_9.js",
+    "name": "verification.server",
+    "imports": [
+      "app/utils/prisma.server.ts"
+    ]
+  },
+  "_webauthn.server-BS0Q3EyX.js": {
+    "file": "assets/webauthn.server-BS0Q3EyX.js",
+    "name": "webauthn.server",
+    "imports": [
+      "app/utils/env.server.ts",
+      "_misc-FrBARr7d.js"
+    ]
+  },
+  "app/entry.client.tsx": {
+    "file": "assets/entry.client-l0sNRNKZ.js",
+    "name": "entry.client",
+    "src": "app/entry.client.tsx",
+    "isEntry": true
+  },
+  "app/root.tsx?__react-router-build-client-route": {
+    "file": "assets/root-C8CKsBUL.js",
+    "name": "root",
+    "src": "app/root.tsx?__react-router-build-client-route",
+    "isEntry": true,
+    "imports": [
+      "_root-DlWt0BM5.js",
+      "_misc-react-C2uRIOc8.js",
+      "_images-re7rojUo.js",
+      "_misc-FrBARr7d.js",
+      "_icons-M5kjgFpC.js",
+      "_typography-DDpAXXrz.js",
+      "_arrow-button-DdRHDpj_.js",
+      "_button-Afykt1z-.js",
+      "_grid-Bsvu4qfo.js",
+      "_cloudinary-video-CwoAhjR_.js",
+      "_theme-D1p3-T7X.js",
+      "_form-elements-D3OfaKUp.js",
+      "_external-links-C48RBC53.js",
+      "_promotification-v5y-pxqh.js",
+      "_spacer-CSktuGpg.js",
+      "_seo-4BdTaTzS.js",
+      "_header-section-DFZoJrvW.js",
+      "_hero-section-BMV7UOik.js"
+    ]
+  },
+  "app/routes/$.tsx?__react-router-build-client-route": {
+    "file": "assets/_-By1QivqM.js",
+    "name": "_",
+    "src": "app/routes/$.tsx?__react-router-build-client-route",
+    "isEntry": true,
+    "imports": [
+      "_arrow-button-DdRHDpj_.js",
+      "_error-boundary-DKep_1bW.js",
+      "_root-DlWt0BM5.js",
+      "_icons-M5kjgFpC.js",
+      "_typography-DDpAXXrz.js",
+      "_misc-react-C2uRIOc8.js",
+      "_images-re7rojUo.js",
+      "_misc-FrBARr7d.js",
+      "_button-Afykt1z-.js",
+      "_grid-Bsvu4qfo.js",
+      "_cloudinary-video-CwoAhjR_.js",
+      "_theme-D1p3-T7X.js",
+      "_form-elements-D3OfaKUp.js",
+      "_external-links-C48RBC53.js",
+      "_promotification-v5y-pxqh.js",
+      "_spacer-CSktuGpg.js",
+      "_seo-4BdTaTzS.js",
+      "_header-section-DFZoJrvW.js",
+      "_hero-section-BMV7UOik.js"
+    ],
+    "dynamicImports": [
+      "app/utils/not-found-suggestions.server.ts"
+    ]
+  },
+  "app/routes/$slug.tsx?__react-router-build-client-route": {
+    "file": "assets/_slug-vR19izPA.js",
+    "name": "_slug",
+    "src": "app/routes/$slug.tsx?__react-router-build-client-route",
+    "isEntry": true,
+    "imports": [
+      "_arrow-button-DdRHDpj_.js",
+      "_root-DlWt0BM5.js",
+      "_error-boundary-DKep_1bW.js",
+      "_grid-Bsvu4qfo.js",
+      "_typography-DDpAXXrz.js",
+      "_images-re7rojUo.js",
+      "_misc-FrBARr7d.js",
+      "_blog.server-B6K4ppE_.js",
+      "_mdx.server-VXH_XE_2.js",
+      "app/utils/timing.server.ts",
+      "_icons-M5kjgFpC.js",
+      "_misc-react-C2uRIOc8.js",
+      "_button-Afykt1z-.js",
+      "_cloudinary-video-CwoAhjR_.js",
+      "_theme-D1p3-T7X.js",
+      "_form-elements-D3OfaKUp.js",
+      "_external-links-C48RBC53.js",
+      "_promotification-v5y-pxqh.js",
+      "_spacer-CSktuGpg.js",
+      "_seo-4BdTaTzS.js",
+      "_header-section-DFZoJrvW.js",
+      "_hero-section-BMV7UOik.js",
+      "_cache.server-2JABZFe3.js",
+      "app/utils/env.server.ts",
+      "app/utils/session.server.ts",
+      "app/utils/prisma.server.ts",
+      "app/utils/client.server.ts",
+      "_discord.server-C7ZLZFlA.js",
+      "_fetch-with-timeout.server-BL1zZ7UJ.js",
+      "_github.server-CiCPbhra.js",
+      "_markdown.server-j4UBNgbo.js"
+    ],
+    "dynamicImports": [
+      "app/utils/not-found-suggestions.server.ts"
+    ]
+  },
+  "app/routes/404.tsx?__react-router-build-client-route": {
+    "file": "assets/404-m13QzXqW.js",
+    "name": "404",
+    "src": "app/routes/404.tsx?__react-router-build-client-route",
+    "isEntry": true,
+    "imports": [
+      "_hero-section-BMV7UOik.js",
+      "_images-re7rojUo.js",
+      "_arrow-button-DdRHDpj_.js",
+      "_icons-M5kjgFpC.js",
+      "_typography-DDpAXXrz.js",
+      "_grid-Bsvu4qfo.js",
+      "_misc-FrBARr7d.js"
+    ]
+  },
+  "app/routes/500.tsx?__react-router-build-client-route": {
+    "file": "assets/500-C0UYkstd.js",
+    "name": "500",
+    "src": "app/routes/500.tsx?__react-router-build-client-route",
+    "isEntry": true,
+    "imports": [
+      "_root-DlWt0BM5.js",
+      "_misc-react-C2uRIOc8.js",
+      "_icons-M5kjgFpC.js",
+      "_typography-DDpAXXrz.js",
+      "_arrow-button-DdRHDpj_.js",
+      "_button-Afykt1z-.js",
+      "_misc-FrBARr7d.js",
+      "_grid-Bsvu4qfo.js",
+      "_cloudinary-video-CwoAhjR_.js",
+      "_images-re7rojUo.js",
+      "_theme-D1p3-T7X.js",
+      "_form-elements-D3OfaKUp.js",
+      "_external-links-C48RBC53.js",
+      "_promotification-v5y-pxqh.js",
+      "_spacer-CSktuGpg.js",
+      "_seo-4BdTaTzS.js",
+      "_header-section-DFZoJrvW.js",
+      "_hero-section-BMV7UOik.js"
+    ]
+  },
+  "app/routes/[.]well-known/oauth-authorization-server.ts?__react-router-build-client-route": {
+    "file": "assets/oauth-authorization-server-Dk9nHnBV.js",
+    "name": "oauth-authorization-server",
+    "src": "app/routes/[.]well-known/oauth-authorization-server.ts?__react-router-build-client-route",
+    "isEntry": true
+  },
+  "app/routes/[.]well-known/oauth-protected-resource.ts?__react-router-build-client-route": {
+    "file": "assets/oauth-protected-resource-Ds12vvpl.js",
+    "name": "oauth-protected-resource",
+    "src": "app/routes/[.]well-known/oauth-protected-resource.ts?__react-router-build-client-route",
+    "isEntry": true
+  },
+  "app/routes/about.tsx?__react-router-build-client-route": {
+    "file": "assets/about-DwZGiclk.js",
+    "name": "about",
+    "src": "app/routes/about.tsx?__react-router-build-client-route",
+    "isEntry": true,
+    "imports": [
+      "_arrow-button-DdRHDpj_.js",
+      "_feature-card-BVbTeXh_.js",
+      "_fullscreen-yt-embed-W7rSb4jy.js",
+      "_grid-Bsvu4qfo.js",
+      "_icons-M5kjgFpC.js",
+      "_root-DlWt0BM5.js",
+      "_header-section-DFZoJrvW.js",
+      "_hero-section-BMV7UOik.js",
+      "_typography-DDpAXXrz.js",
+      "_images-re7rojUo.js",
+      "_blog.server-B6K4ppE_.js",
+      "_misc-FrBARr7d.js",
+      "_seo-4BdTaTzS.js",
+      "_talks.server-BPtXW1Vn.js",
+      "app/utils/timing.server.ts",
+      "_misc-react-C2uRIOc8.js",
+      "_button-Afykt1z-.js",
+      "_cloudinary-video-CwoAhjR_.js",
+      "_theme-D1p3-T7X.js",
+      "_form-elements-D3OfaKUp.js",
+      "_external-links-C48RBC53.js",
+      "_promotification-v5y-pxqh.js",
+      "_spacer-CSktuGpg.js",
+      "_cache.server-2JABZFe3.js",
+      "app/utils/env.server.ts",
+      "app/utils/session.server.ts",
+      "app/utils/prisma.server.ts",
+      "app/utils/client.server.ts",
+      "_discord.server-C7ZLZFlA.js",
+      "_mdx.server-VXH_XE_2.js",
+      "_fetch-with-timeout.server-BL1zZ7UJ.js",
+      "_github.server-CiCPbhra.js",
+      "_markdown.server-j4UBNgbo.js"
+    ]
+  },
+  "app/routes/action/kit.tsx?__react-router-build-client-route": {
+    "file": "assets/kit-B4ZUV1is.js",
+    "name": "kit",
+    "src": "app/routes/action/kit.tsx?__react-router-build-client-route",
+    "isEntry": true,
+    "imports": [
+      "_cloudinary-video-CwoAhjR_.js",
+      "_grid-Bsvu4qfo.js",
+      "_hero-section-BMV7UOik.js",
+      "_spacer-CSktuGpg.js",
+      "_typography-DDpAXXrz.js",
+      "_misc-FrBARr7d.js",
+      "app/utils/user-info.server.ts",
+      "_kit.server-DZL11c9X.js",
+      "_images-re7rojUo.js",
+      "_arrow-button-DdRHDpj_.js",
+      "_icons-M5kjgFpC.js",
+      "_cache.server-2JABZFe3.js",
+      "app/utils/env.server.ts",
+      "app/utils/session.server.ts",
+      "app/utils/prisma.server.ts",
+      "app/utils/timing.server.ts",
+      "_discord.server-C7ZLZFlA.js",
+      "_fetch-with-timeout.server-BL1zZ7UJ.js",
+      "_misc-react-C2uRIOc8.js"
+    ]
+  },
+  "app/routes/action/mark-as-read.tsx?__react-router-build-client-route": {
+    "file": "assets/mark-as-read-Gy6twAoU.js",
+    "name": "mark-as-read",
+    "src": "app/routes/action/mark-as-read.tsx?__react-router-build-client-route",
+    "isEntry": true,
+    "imports": [
+      "_mark-as-read-B1_Hi1Np.js",
+      "_blog.server-B6K4ppE_.js",
+      "_cache.server-2JABZFe3.js",
+      "app/utils/env.server.ts",
+      "app/utils/session.server.ts",
+      "app/utils/prisma.server.ts",
+      "app/utils/timing.server.ts",
+      "app/utils/client.server.ts",
+      "_discord.server-C7ZLZFlA.js",
+      "_misc-FrBARr7d.js",
+      "_mdx.server-VXH_XE_2.js",
+      "_fetch-with-timeout.server-BL1zZ7UJ.js",
+      "_github.server-CiCPbhra.js",
+      "_markdown.server-j4UBNgbo.js",
+      "_root-DlWt0BM5.js",
+      "_misc-react-C2uRIOc8.js",
+      "_images-re7rojUo.js",
+      "_icons-M5kjgFpC.js",
+      "_typography-DDpAXXrz.js",
+      "_arrow-button-DdRHDpj_.js",
+      "_button-Afykt1z-.js",
+      "_grid-Bsvu4qfo.js",
+      "_cloudinary-video-CwoAhjR_.js",
+      "_theme-D1p3-T7X.js",
+      "_form-elements-D3OfaKUp.js",
+      "_external-links-C48RBC53.js",
+      "_promotification-v5y-pxqh.js",
+      "_spacer-CSktuGpg.js",
+      "_seo-4BdTaTzS.js",
+      "_header-section-DFZoJrvW.js",
+      "_hero-section-BMV7UOik.js"
+    ]
+  },
+  "app/routes/action/refresh-cache.tsx?__react-router-build-client-route": {
+    "file": "assets/refresh-cache-Gy9CPT1q.js",
+    "name": "refresh-cache",
+    "src": "app/routes/action/refresh-cache.tsx?__react-router-build-client-route",
+    "isEntry": true,
+    "imports": [
+      "_refresh-cache-LQONPSFF.js",
+      "_cache.server-2JABZFe3.js",
+      "app/utils/env.server.ts",
+      "app/utils/session.server.ts",
+      "app/utils/prisma.server.ts",
+      "app/utils/timing.server.ts",
+      "_credits.server-Cu16pgE4.js",
+      "_github.server-CiCPbhra.js",
+      "_misc-FrBARr7d.js",
+      "_mdx.server-VXH_XE_2.js",
+      "_fetch-with-timeout.server-BL1zZ7UJ.js",
+      "_markdown.server-j4UBNgbo.js",
+      "_resume.server-BRNf3SP6.js",
+      "_talks.server-BPtXW1Vn.js",
+      "_testimonials.server-C1q15ty0.js"
+    ]
+  },
+  "app/routes/action/set-theme.tsx?__react-router-build-client-route": {
+    "file": "assets/set-theme-DuGCVF8d.js",
+    "name": "set-theme",
+    "src": "app/routes/action/set-theme.tsx?__react-router-build-client-route",
+    "isEntry": true,
+    "imports": [
+      "app/utils/theme.server.ts",
+      "_theme-D1p3-T7X.js"
+    ]
+  },
+  "app/routes/blog.tsx?__react-router-build-client-route": {
+    "file": "assets/blog-CHGCTKOB.js",
+    "name": "blog",
+    "src": "app/routes/blog.tsx?__react-router-build-client-route",
+    "isEntry": true,
+    "imports": [
+      "_arrow-button-DdRHDpj_.js",
+      "_root-DlWt0BM5.js",
+      "_button-Afykt1z-.js",
+      "_grid-Bsvu4qfo.js",
+      "_icons-M5kjgFpC.js",
+      "_featured-section-DrxtSDSM.js",
+      "_hero-section-BMV7UOik.js",
+      "_spacer-CSktuGpg.js",
+      "_tag-Bs3TtQGk.js",
+      "_team-stats-LjgwO2p_.js",
+      "_typography-DDpAXXrz.js",
+      "_images-re7rojUo.js",
+      "_external-links-C48RBC53.js",
+      "_blog.server-B6K4ppE_.js",
+      "_mdx.server-VXH_XE_2.js",
+      "_misc-react-C2uRIOc8.js",
+      "_seo-4BdTaTzS.js",
+      "app/utils/timing.server.ts",
+      "_misc-FrBARr7d.js",
+      "_cloudinary-video-CwoAhjR_.js",
+      "_theme-D1p3-T7X.js",
+      "_form-elements-D3OfaKUp.js",
+      "_promotification-v5y-pxqh.js",
+      "_header-section-DFZoJrvW.js",
+      "_cache.server-2JABZFe3.js",
+      "app/utils/env.server.ts",
+      "app/utils/session.server.ts",
+      "app/utils/prisma.server.ts",
+      "app/utils/client.server.ts",
+      "_discord.server-C7ZLZFlA.js",
+      "_fetch-with-timeout.server-BL1zZ7UJ.js",
+      "_github.server-CiCPbhra.js",
+      "_markdown.server-j4UBNgbo.js"
+    ]
+  },
+  "app/routes/blog[.]json.tsx?__react-router-build-client-route": {
+    "file": "assets/blog_._json-Blf7EdMW.js",
+    "name": "blog_._json",
+    "src": "app/routes/blog[.]json.tsx?__react-router-build-client-route",
+    "isEntry": true,
+    "imports": [
+      "_blog.server-B6K4ppE_.js",
+      "_cache.server-2JABZFe3.js",
+      "app/utils/env.server.ts",
+      "app/utils/session.server.ts",
+      "app/utils/prisma.server.ts",
+      "app/utils/timing.server.ts",
+      "app/utils/client.server.ts",
+      "_discord.server-C7ZLZFlA.js",
+      "_misc-FrBARr7d.js",
+      "_mdx.server-VXH_XE_2.js",
+      "_fetch-with-timeout.server-BL1zZ7UJ.js",
+      "_github.server-CiCPbhra.js",
+      "_markdown.server-j4UBNgbo.js",
+      "_root-DlWt0BM5.js",
+      "_misc-react-C2uRIOc8.js",
+      "_images-re7rojUo.js",
+      "_icons-M5kjgFpC.js",
+      "_typography-DDpAXXrz.js",
+      "_arrow-button-DdRHDpj_.js",
+      "_button-Afykt1z-.js",
+      "_grid-Bsvu4qfo.js",
+      "_cloudinary-video-CwoAhjR_.js",
+      "_theme-D1p3-T7X.js",
+      "_form-elements-D3OfaKUp.js",
+      "_external-links-C48RBC53.js",
+      "_promotification-v5y-pxqh.js",
+      "_spacer-CSktuGpg.js",
+      "_seo-4BdTaTzS.js",
+      "_header-section-DFZoJrvW.js",
+      "_hero-section-BMV7UOik.js"
+    ]
+  },
+  "app/routes/blog_/$slug.tsx?__react-router-build-client-route": {
+    "file": "assets/_slug-DE9c2kpg.js",
+    "name": "_slug",
+    "src": "app/routes/blog_/$slug.tsx?__react-router-build-client-route",
+    "isEntry": true,
+    "imports": [
+      "_arrow-button-DdRHDpj_.js",
+      "_root-DlWt0BM5.js",
+      "_course-card-BJ7lfH9a.js",
+      "_error-boundary-DKep_1bW.js",
+      "_grid-Bsvu4qfo.js",
+      "_spacer-CSktuGpg.js",
+      "_team-stats-LjgwO2p_.js",
+      "_typography-DDpAXXrz.js",
+      "_external-links-C48RBC53.js",
+      "_images-re7rojUo.js",
+      "_favorite-k_MShDQQ.js",
+      "_blog.server-B6K4ppE_.js",
+      "_mdx.server-VXH_XE_2.js",
+      "_misc-FrBARr7d.js",
+      "app/utils/prisma.server.ts",
+      "app/utils/session.server.ts",
+      "app/utils/timing.server.ts",
+      "_mark-as-read-B1_Hi1Np.js",
+      "_icons-M5kjgFpC.js",
+      "_misc-react-C2uRIOc8.js",
+      "_button-Afykt1z-.js",
+      "_cloudinary-video-CwoAhjR_.js",
+      "_theme-D1p3-T7X.js",
+      "_form-elements-D3OfaKUp.js",
+      "_promotification-v5y-pxqh.js",
+      "_seo-4BdTaTzS.js",
+      "_header-section-DFZoJrvW.js",
+      "_hero-section-BMV7UOik.js",
+      "_cache.server-2JABZFe3.js",
+      "app/utils/env.server.ts",
+      "app/utils/client.server.ts",
+      "_discord.server-C7ZLZFlA.js",
+      "_fetch-with-timeout.server-BL1zZ7UJ.js",
+      "_github.server-CiCPbhra.js",
+      "_markdown.server-j4UBNgbo.js"
+    ],
+    "dynamicImports": [
+      "app/utils/not-found-suggestions.server.ts"
+    ]
+  },
+  "app/routes/blog_/list.tsx?__react-router-build-client-route": {
+    "file": "assets/list-BcNUnv0H.js",
+    "name": "list",
+    "src": "app/routes/blog_/list.tsx?__react-router-build-client-route",
+    "isEntry": true,
+    "imports": [
+      "_grid-Bsvu4qfo.js",
+      "_icons-M5kjgFpC.js",
+      "_hero-section-BMV7UOik.js",
+      "_spacer-CSktuGpg.js",
+      "_typography-DDpAXXrz.js",
+      "_images-re7rojUo.js",
+      "_markdown.server-j4UBNgbo.js",
+      "_mdx.server-VXH_XE_2.js",
+      "_arrow-button-DdRHDpj_.js",
+      "_misc-FrBARr7d.js",
+      "_cache.server-2JABZFe3.js",
+      "app/utils/env.server.ts",
+      "app/utils/session.server.ts",
+      "app/utils/prisma.server.ts",
+      "app/utils/timing.server.ts",
+      "_fetch-with-timeout.server-BL1zZ7UJ.js",
+      "_github.server-CiCPbhra.js"
+    ]
+  },
+  "app/routes/blog_/rss[.]xml.tsx?__react-router-build-client-route": {
+    "file": "assets/rss_._xml-Bh8A24B7.js",
+    "name": "rss_._xml",
+    "src": "app/routes/blog_/rss[.]xml.tsx?__react-router-build-client-route",
+    "isEntry": true,
+    "imports": [
+      "_mdx.server-VXH_XE_2.js",
+      "_misc-FrBARr7d.js",
+      "_cache.server-2JABZFe3.js",
+      "app/utils/env.server.ts",
+      "app/utils/session.server.ts",
+      "app/utils/prisma.server.ts",
+      "app/utils/timing.server.ts",
+      "_fetch-with-timeout.server-BL1zZ7UJ.js",
+      "_github.server-CiCPbhra.js",
+      "_markdown.server-j4UBNgbo.js"
+    ]
+  },
+  "app/routes/cache.admin.tsx?__react-router-build-client-route": {
+    "file": "assets/cache.admin-BDaeNWU6.js",
+    "name": "cache.admin",
+    "src": "app/routes/cache.admin.tsx?__react-router-build-client-route",
+    "isEntry": true,
+    "imports": [
+      "_button-Afykt1z-.js",
+      "_form-elements-D3OfaKUp.js",
+      "_icons-M5kjgFpC.js",
+      "_spacer-CSktuGpg.js",
+      "_typography-DDpAXXrz.js",
+      "_cache.server-2JABZFe3.js",
+      "_misc-react-C2uRIOc8.js",
+      "app/utils/session.server.ts",
+      "app/utils/env.server.ts",
+      "app/utils/timing.server.ts",
+      "_images-re7rojUo.js",
+      "_misc-FrBARr7d.js",
+      "app/utils/prisma.server.ts"
+    ]
+  },
+  "app/routes/calls/$season/$episode.tsx?__react-router-build-client-route": {
+    "file": "assets/_episode-B8Vhf2iS.js",
+    "name": "_episode",
+    "src": "app/routes/calls/$season/$episode.tsx?__react-router-build-client-route",
+    "isEntry": true,
+    "imports": [
+      "_call-kent-BLqBomXF.js",
+      "_misc-FrBARr7d.js",
+      "app/utils/timing.server.ts",
+      "app/utils/transistor.server.ts",
+      "_images-re7rojUo.js",
+      "_abort-utils.server-Bx3f6jnJ.js",
+      "_cache.server-2JABZFe3.js",
+      "app/utils/env.server.ts",
+      "app/utils/session.server.ts",
+      "app/utils/prisma.server.ts",
+      "_markdown.server-j4UBNgbo.js",
+      "app/utils/user-info.server.ts",
+      "_kit.server-DZL11c9X.js",
+      "_discord.server-C7ZLZFlA.js",
+      "_fetch-with-timeout.server-BL1zZ7UJ.js",
+      "_misc-react-C2uRIOc8.js"
+    ]
+  },
+  "app/routes/calls/$season/$episode/$slug.tsx?__react-router-build-client-route": {
+    "file": "assets/_slug-CXh760cA.js",
+    "name": "_slug",
+    "src": "app/routes/calls/$season/$episode/$slug.tsx?__react-router-build-client-route",
+    "isEntry": true,
+    "imports": [
+      "_root-DlWt0BM5.js",
+      "_icons-M5kjgFpC.js",
+      "_typography-DDpAXXrz.js",
+      "_favorite-k_MShDQQ.js",
+      "_call-kent-BLqBomXF.js",
+      "_misc-FrBARr7d.js",
+      "app/utils/prisma.server.ts",
+      "_seo-4BdTaTzS.js",
+      "app/utils/session.server.ts",
+      "_theme-D1p3-T7X.js",
+      "app/utils/timing.server.ts",
+      "app/utils/transistor.server.ts",
+      "__layout-Cq-rYOmj.js",
+      "_misc-react-C2uRIOc8.js",
+      "_images-re7rojUo.js",
+      "_arrow-button-DdRHDpj_.js",
+      "_button-Afykt1z-.js",
+      "_grid-Bsvu4qfo.js",
+      "_cloudinary-video-CwoAhjR_.js",
+      "_form-elements-D3OfaKUp.js",
+      "_external-links-C48RBC53.js",
+      "_promotification-v5y-pxqh.js",
+      "_spacer-CSktuGpg.js",
+      "_header-section-DFZoJrvW.js",
+      "_hero-section-BMV7UOik.js",
+      "app/utils/env.server.ts",
+      "_abort-utils.server-Bx3f6jnJ.js",
+      "_cache.server-2JABZFe3.js",
+      "_markdown.server-j4UBNgbo.js",
+      "app/utils/user-info.server.ts",
+      "_kit.server-DZL11c9X.js",
+      "_discord.server-C7ZLZFlA.js",
+      "_fetch-with-timeout.server-BL1zZ7UJ.js",
+      "_podcast-subs-C0RheH6V.js",
+      "_blog.server-B6K4ppE_.js",
+      "app/utils/client.server.ts",
+      "_mdx.server-VXH_XE_2.js",
+      "_github.server-CiCPbhra.js"
+    ]
+  },
+  "app/routes/calls/$season/_layout.tsx?__react-router-build-client-route": {
+    "file": "assets/_layout-iolQPToU.js",
+    "name": "_layout",
+    "src": "app/routes/calls/$season/_layout.tsx?__react-router-build-client-route",
+    "isEntry": true,
+    "imports": [
+      "_root-DlWt0BM5.js",
+      "_grid-Bsvu4qfo.js",
+      "_icons-M5kjgFpC.js",
+      "_typography-DDpAXXrz.js",
+      "_call-kent-BLqBomXF.js",
+      "_misc-react-C2uRIOc8.js",
+      "app/utils/timing.server.ts",
+      "app/utils/transistor.server.ts",
+      "__layout-Cq-rYOmj.js",
+      "_misc-FrBARr7d.js",
+      "_arrow-button-DdRHDpj_.js",
+      "_button-Afykt1z-.js",
+      "_cloudinary-video-CwoAhjR_.js",
+      "_images-re7rojUo.js",
+      "_theme-D1p3-T7X.js",
+      "_form-elements-D3OfaKUp.js",
+      "_external-links-C48RBC53.js",
+      "_promotification-v5y-pxqh.js",
+      "_spacer-CSktuGpg.js",
+      "_seo-4BdTaTzS.js",
+      "_header-section-DFZoJrvW.js",
+      "_hero-section-BMV7UOik.js",
+      "_abort-utils.server-Bx3f6jnJ.js",
+      "_cache.server-2JABZFe3.js",
+      "app/utils/env.server.ts",
+      "app/utils/session.server.ts",
+      "app/utils/prisma.server.ts",
+      "_markdown.server-j4UBNgbo.js",
+      "app/utils/user-info.server.ts",
+      "_kit.server-DZL11c9X.js",
+      "_discord.server-C7ZLZFlA.js",
+      "_fetch-with-timeout.server-BL1zZ7UJ.js",
+      "_podcast-subs-C0RheH6V.js",
+      "_blog.server-B6K4ppE_.js",
+      "app/utils/client.server.ts",
+      "_mdx.server-VXH_XE_2.js",
+      "_github.server-CiCPbhra.js"
+    ]
+  },
+  "app/routes/calls/_layout.tsx?__react-router-build-client-route": {
+    "file": "assets/_layout-1juM86k3.js",
+    "name": "_layout",
+    "src": "app/routes/calls/_layout.tsx?__react-router-build-client-route",
+    "isEntry": true,
+    "imports": [
+      "__layout-Cq-rYOmj.js",
+      "_button-Afykt1z-.js",
+      "_misc-react-C2uRIOc8.js",
+      "_images-re7rojUo.js",
+      "_misc-FrBARr7d.js",
+      "_grid-Bsvu4qfo.js",
+      "_icons-M5kjgFpC.js",
+      "_podcast-subs-C0RheH6V.js",
+      "_root-DlWt0BM5.js",
+      "_typography-DDpAXXrz.js",
+      "_arrow-button-DdRHDpj_.js",
+      "_cloudinary-video-CwoAhjR_.js",
+      "_theme-D1p3-T7X.js",
+      "_form-elements-D3OfaKUp.js",
+      "_external-links-C48RBC53.js",
+      "_promotification-v5y-pxqh.js",
+      "_spacer-CSktuGpg.js",
+      "_seo-4BdTaTzS.js",
+      "_header-section-DFZoJrvW.js",
+      "_hero-section-BMV7UOik.js",
+      "_blog.server-B6K4ppE_.js",
+      "_cache.server-2JABZFe3.js",
+      "app/utils/env.server.ts",
+      "app/utils/session.server.ts",
+      "app/utils/prisma.server.ts",
+      "app/utils/timing.server.ts",
+      "app/utils/client.server.ts",
+      "_discord.server-C7ZLZFlA.js",
+      "_mdx.server-VXH_XE_2.js",
+      "_fetch-with-timeout.server-BL1zZ7UJ.js",
+      "_github.server-CiCPbhra.js",
+      "_markdown.server-j4UBNgbo.js",
+      "app/utils/transistor.server.ts",
+      "_abort-utils.server-Bx3f6jnJ.js",
+      "_call-kent-BLqBomXF.js",
+      "app/utils/user-info.server.ts",
+      "_kit.server-DZL11c9X.js"
+    ]
+  },
+  "app/routes/calls/index.tsx?__react-router-build-client-route": {
+    "file": "assets/index-CNUSS5lV.js",
+    "name": "index",
+    "src": "app/routes/calls/index.tsx?__react-router-build-client-route",
+    "isEntry": true,
+    "imports": [
+      "app/utils/transistor.server.ts",
+      "__layout-Cq-rYOmj.js",
+      "_abort-utils.server-Bx3f6jnJ.js",
+      "_cache.server-2JABZFe3.js",
+      "app/utils/env.server.ts",
+      "app/utils/session.server.ts",
+      "app/utils/prisma.server.ts",
+      "app/utils/timing.server.ts",
+      "_call-kent-BLqBomXF.js",
+      "_images-re7rojUo.js",
+      "_misc-FrBARr7d.js",
+      "_markdown.server-j4UBNgbo.js",
+      "app/utils/user-info.server.ts",
+      "_kit.server-DZL11c9X.js",
+      "_discord.server-C7ZLZFlA.js",
+      "_fetch-with-timeout.server-BL1zZ7UJ.js",
+      "_misc-react-C2uRIOc8.js",
+      "_button-Afykt1z-.js",
+      "_grid-Bsvu4qfo.js",
+      "_icons-M5kjgFpC.js",
+      "_podcast-subs-C0RheH6V.js",
+      "_root-DlWt0BM5.js",
+      "_typography-DDpAXXrz.js",
+      "_arrow-button-DdRHDpj_.js",
+      "_cloudinary-video-CwoAhjR_.js",
+      "_theme-D1p3-T7X.js",
+      "_form-elements-D3OfaKUp.js",
+      "_external-links-C48RBC53.js",
+      "_promotification-v5y-pxqh.js",
+      "_spacer-CSktuGpg.js",
+      "_seo-4BdTaTzS.js",
+      "_header-section-DFZoJrvW.js",
+      "_hero-section-BMV7UOik.js",
+      "_blog.server-B6K4ppE_.js",
+      "app/utils/client.server.ts",
+      "_mdx.server-VXH_XE_2.js",
+      "_github.server-CiCPbhra.js"
+    ]
+  },
+  "app/routes/calls_.admin/$callId.tsx?__react-router-build-client-route": {
+    "file": "assets/_callId-DXUy4_Hf.js",
+    "name": "_callId",
+    "src": "app/routes/calls_.admin/$callId.tsx?__react-router-build-client-route",
+    "isEntry": true,
+    "imports": [
+      "_button-Afykt1z-.js",
+      "_recording-form-ByRzRVVj.js",
+      "_icons-M5kjgFpC.js",
+      "_promotification-v5y-pxqh.js",
+      "_typography-DDpAXXrz.js",
+      "_misc-react-C2uRIOc8.js",
+      "app/utils/prisma.server.ts",
+      "app/utils/session.server.ts",
+      "_root-DlWt0BM5.js",
+      "_misc-FrBARr7d.js",
+      "_tag-Bs3TtQGk.js",
+      "_call-kent-BLqBomXF.js",
+      "_images-re7rojUo.js",
+      "_character-countdown-D-g85829.js",
+      "_form-elements-D3OfaKUp.js",
+      "app/utils/env.server.ts",
+      "app/utils/timing.server.ts",
+      "_arrow-button-DdRHDpj_.js",
+      "_grid-Bsvu4qfo.js",
+      "_cloudinary-video-CwoAhjR_.js",
+      "_theme-D1p3-T7X.js",
+      "_external-links-C48RBC53.js",
+      "_spacer-CSktuGpg.js",
+      "_seo-4BdTaTzS.js",
+      "_header-section-DFZoJrvW.js",
+      "_hero-section-BMV7UOik.js"
+    ]
+  },
+  "app/routes/calls_.admin/_layout.tsx?__react-router-build-client-route": {
+    "file": "assets/_layout-DantX4U7.js",
+    "name": "_layout",
+    "src": "app/routes/calls_.admin/_layout.tsx?__react-router-build-client-route",
+    "isEntry": true,
+    "imports": [
+      "_grid-Bsvu4qfo.js",
+      "_spacer-CSktuGpg.js",
+      "_typography-DDpAXXrz.js",
+      "_misc-react-C2uRIOc8.js",
+      "app/utils/prisma.server.ts",
+      "app/utils/session.server.ts",
+      "_root-DlWt0BM5.js",
+      "_misc-FrBARr7d.js",
+      "_images-re7rojUo.js",
+      "app/utils/env.server.ts",
+      "app/utils/timing.server.ts",
+      "_icons-M5kjgFpC.js",
+      "_arrow-button-DdRHDpj_.js",
+      "_button-Afykt1z-.js",
+      "_cloudinary-video-CwoAhjR_.js",
+      "_theme-D1p3-T7X.js",
+      "_form-elements-D3OfaKUp.js",
+      "_external-links-C48RBC53.js",
+      "_promotification-v5y-pxqh.js",
+      "_seo-4BdTaTzS.js",
+      "_header-section-DFZoJrvW.js",
+      "_hero-section-BMV7UOik.js"
+    ]
+  },
+  "app/routes/calls_.admin/index.tsx?__react-router-build-client-route": {
+    "file": "assets/index-BYgYLnrT.js",
+    "name": "index",
+    "src": "app/routes/calls_.admin/index.tsx?__react-router-build-client-route",
+    "isEntry": true,
+    "imports": [
+      "_icons-M5kjgFpC.js",
+      "_typography-DDpAXXrz.js"
+    ]
+  },
+  "app/routes/calls_.record/$callId.tsx?__react-router-build-client-route": {
+    "file": "assets/_callId-D2hyDmXT.js",
+    "name": "_callId",
+    "src": "app/routes/calls_.record/$callId.tsx?__react-router-build-client-route",
+    "isEntry": true,
+    "imports": [
+      "_button-Afykt1z-.js",
+      "_typography-DDpAXXrz.js",
+      "_misc-react-C2uRIOc8.js",
+      "app/utils/prisma.server.ts",
+      "app/utils/session.server.ts",
+      "_misc-FrBARr7d.js",
+      "_images-re7rojUo.js",
+      "app/utils/env.server.ts",
+      "app/utils/timing.server.ts"
+    ],
+    "dynamicImports": [
+      "app/utils/call-kent-audio-storage.server.ts"
+    ]
+  },
+  "app/routes/calls_.record/_layout.tsx?__react-router-build-client-route": {
+    "file": "assets/_layout-DlSZxpPE.js",
+    "name": "_layout",
+    "src": "app/routes/calls_.record/_layout.tsx?__react-router-build-client-route",
+    "isEntry": true,
+    "imports": [
+      "_arrow-button-DdRHDpj_.js",
+      "_button-Afykt1z-.js",
+      "_grid-Bsvu4qfo.js",
+      "_typography-DDpAXXrz.js",
+      "_misc-FrBARr7d.js",
+      "app/utils/prisma.server.ts",
+      "app/utils/session.server.ts",
+      "_root-DlWt0BM5.js",
+      "_icons-M5kjgFpC.js",
+      "_misc-react-C2uRIOc8.js",
+      "_images-re7rojUo.js",
+      "app/utils/env.server.ts",
+      "app/utils/timing.server.ts",
+      "_cloudinary-video-CwoAhjR_.js",
+      "_theme-D1p3-T7X.js",
+      "_form-elements-D3OfaKUp.js",
+      "_external-links-C48RBC53.js",
+      "_promotification-v5y-pxqh.js",
+      "_spacer-CSktuGpg.js",
+      "_seo-4BdTaTzS.js",
+      "_header-section-DFZoJrvW.js",
+      "_hero-section-BMV7UOik.js"
+    ]
+  },
+  "app/routes/calls_.record/index.tsx?__react-router-build-client-route": {
+    "file": "assets/index-BYJrufLe.js",
+    "name": "index",
+    "src": "app/routes/calls_.record/index.tsx?__react-router-build-client-route",
+    "isEntry": true
+  },
+  "app/routes/calls_.record/new.tsx?__react-router-build-client-route": {
+    "file": "assets/new-C6e86ZWH.js",
+    "name": "new",
+    "src": "app/routes/calls_.record/new.tsx?__react-router-build-client-route",
+    "isEntry": true,
+    "imports": [
+      "_button-Afykt1z-.js",
+      "_recording-form-ByRzRVVj.js",
+      "_grid-Bsvu4qfo.js",
+      "_root-DlWt0BM5.js",
+      "_typography-DDpAXXrz.js",
+      "_text-to-speech-Br17YJhq.js",
+      "_misc-react-C2uRIOc8.js",
+      "_images-re7rojUo.js",
+      "_misc-FrBARr7d.js",
+      "_icons-M5kjgFpC.js",
+      "_tag-Bs3TtQGk.js",
+      "_call-kent-BLqBomXF.js",
+      "_character-countdown-D-g85829.js",
+      "_form-elements-D3OfaKUp.js",
+      "_arrow-button-DdRHDpj_.js",
+      "_cloudinary-video-CwoAhjR_.js",
+      "_theme-D1p3-T7X.js",
+      "_external-links-C48RBC53.js",
+      "_promotification-v5y-pxqh.js",
+      "_spacer-CSktuGpg.js",
+      "_seo-4BdTaTzS.js",
+      "_header-section-DFZoJrvW.js",
+      "_hero-section-BMV7UOik.js",
+      "_cloudflare-ai-utils.server-Cz-KPybL.js",
+      "app/utils/env.server.ts",
+      "app/utils/session.server.ts",
+      "app/utils/prisma.server.ts",
+      "app/utils/timing.server.ts"
+    ]
+  },
+  "app/routes/chats/$season.tsx?__react-router-build-client-route": {
+    "file": "assets/_season-l1XG1V-x.js",
+    "name": "_season",
+    "src": "app/routes/chats/$season.tsx?__react-router-build-client-route",
+    "isEntry": true,
+    "imports": [
+      "_root-DlWt0BM5.js",
+      "_grid-Bsvu4qfo.js",
+      "_icons-M5kjgFpC.js",
+      "_typography-DDpAXXrz.js",
+      "_chats-with-kent-CLFQh3Ye.js",
+      "_misc-react-C2uRIOc8.js",
+      "app/utils/simplecast.server.ts",
+      "app/utils/timing.server.ts",
+      "_misc-FrBARr7d.js",
+      "_arrow-button-DdRHDpj_.js",
+      "_button-Afykt1z-.js",
+      "_cloudinary-video-CwoAhjR_.js",
+      "_images-re7rojUo.js",
+      "_theme-D1p3-T7X.js",
+      "_form-elements-D3OfaKUp.js",
+      "_external-links-C48RBC53.js",
+      "_promotification-v5y-pxqh.js",
+      "_spacer-CSktuGpg.js",
+      "_seo-4BdTaTzS.js",
+      "_header-section-DFZoJrvW.js",
+      "_hero-section-BMV7UOik.js",
+      "_abort-utils.server-Bx3f6jnJ.js",
+      "_cache.server-2JABZFe3.js",
+      "app/utils/env.server.ts",
+      "app/utils/session.server.ts",
+      "app/utils/prisma.server.ts",
+      "_fetch-with-timeout.server-BL1zZ7UJ.js",
+      "_markdown.server-j4UBNgbo.js"
+    ]
+  },
+  "app/routes/chats/_layout.tsx?__react-router-build-client-route": {
+    "file": "assets/_layout-sjT0qQqV.js",
+    "name": "_layout",
+    "src": "app/routes/chats/_layout.tsx?__react-router-build-client-route",
+    "isEntry": true,
+    "imports": [
+      "_button-Afykt1z-.js",
+      "_grid-Bsvu4qfo.js",
+      "_icons-M5kjgFpC.js",
+      "_podcast-subs-C0RheH6V.js",
+      "_root-DlWt0BM5.js",
+      "_featured-section-DrxtSDSM.js",
+      "_hero-section-BMV7UOik.js",
+      "_spacer-CSktuGpg.js",
+      "_typography-DDpAXXrz.js",
+      "_external-links-C48RBC53.js",
+      "_images-re7rojUo.js",
+      "_blog.server-B6K4ppE_.js",
+      "_chats-with-kent-CLFQh3Ye.js",
+      "_misc-FrBARr7d.js",
+      "_seo-4BdTaTzS.js",
+      "app/utils/simplecast.server.ts",
+      "app/utils/timing.server.ts",
+      "_listify-DooNzvOm.js",
+      "_misc-react-C2uRIOc8.js",
+      "_arrow-button-DdRHDpj_.js",
+      "_cloudinary-video-CwoAhjR_.js",
+      "_theme-D1p3-T7X.js",
+      "_form-elements-D3OfaKUp.js",
+      "_promotification-v5y-pxqh.js",
+      "_header-section-DFZoJrvW.js",
+      "_cache.server-2JABZFe3.js",
+      "app/utils/env.server.ts",
+      "app/utils/session.server.ts",
+      "app/utils/prisma.server.ts",
+      "app/utils/client.server.ts",
+      "_discord.server-C7ZLZFlA.js",
+      "_mdx.server-VXH_XE_2.js",
+      "_fetch-with-timeout.server-BL1zZ7UJ.js",
+      "_github.server-CiCPbhra.js",
+      "_markdown.server-j4UBNgbo.js",
+      "_abort-utils.server-Bx3f6jnJ.js"
+    ]
+  },
+  "app/routes/chats/guest-info.tsx?__react-router-build-client-route": {
+    "file": "assets/guest-info-WN6JlHlY.js",
+    "name": "guest-info",
+    "src": "app/routes/chats/guest-info.tsx?__react-router-build-client-route",
+    "isEntry": true,
+    "imports": [
+      "_misc-react-C2uRIOc8.js",
+      "_images-re7rojUo.js",
+      "_misc-FrBARr7d.js"
+    ]
+  },
+  "app/routes/chats/index.tsx?__react-router-build-client-route": {
+    "file": "assets/index-DnpDjMFQ.js",
+    "name": "index",
+    "src": "app/routes/chats/index.tsx?__react-router-build-client-route",
+    "isEntry": true,
+    "imports": [
+      "app/utils/simplecast.server.ts",
+      "_abort-utils.server-Bx3f6jnJ.js",
+      "_cache.server-2JABZFe3.js",
+      "app/utils/env.server.ts",
+      "app/utils/session.server.ts",
+      "app/utils/prisma.server.ts",
+      "app/utils/timing.server.ts",
+      "_fetch-with-timeout.server-BL1zZ7UJ.js",
+      "_markdown.server-j4UBNgbo.js",
+      "_misc-FrBARr7d.js"
+    ]
+  },
+  "app/routes/chats_/$season.$episode_.$slug.tsx?__react-router-build-client-route": {
+    "file": "assets/_season._episode_._slug-ChYDYQ4c.js",
+    "name": "_season._episode_._slug",
+    "src": "app/routes/chats_/$season.$episode_.$slug.tsx?__react-router-build-client-route",
+    "isEntry": true,
+    "imports": [
+      "_arrow-button-DdRHDpj_.js",
+      "_root-DlWt0BM5.js",
+      "_grid-Bsvu4qfo.js",
+      "_icons-M5kjgFpC.js",
+      "_featured-section-DrxtSDSM.js",
+      "_spacer-CSktuGpg.js",
+      "_typography-DDpAXXrz.js",
+      "_images-re7rojUo.js",
+      "_favorite-k_MShDQQ.js",
+      "_chats-with-kent-CLFQh3Ye.js",
+      "_misc-react-C2uRIOc8.js",
+      "app/utils/prisma.server.ts",
+      "_seo-4BdTaTzS.js",
+      "app/utils/session.server.ts",
+      "app/utils/simplecast.server.ts",
+      "_theme-D1p3-T7X.js",
+      "app/utils/timing.server.ts",
+      "_misc-FrBARr7d.js",
+      "_listify-DooNzvOm.js",
+      "_button-Afykt1z-.js",
+      "_cloudinary-video-CwoAhjR_.js",
+      "_form-elements-D3OfaKUp.js",
+      "_external-links-C48RBC53.js",
+      "_promotification-v5y-pxqh.js",
+      "_header-section-DFZoJrvW.js",
+      "_hero-section-BMV7UOik.js",
+      "app/utils/env.server.ts",
+      "_abort-utils.server-Bx3f6jnJ.js",
+      "_cache.server-2JABZFe3.js",
+      "_fetch-with-timeout.server-BL1zZ7UJ.js",
+      "_markdown.server-j4UBNgbo.js"
+    ]
+  },
+  "app/routes/chats_/$season_.$episode.tsx?__react-router-build-client-route": {
+    "file": "assets/_season_._episode-CJ8R-8rE.js",
+    "name": "_season_._episode",
+    "src": "app/routes/chats_/$season_.$episode.tsx?__react-router-build-client-route",
+    "isEntry": true,
+    "imports": [
+      "_misc-FrBARr7d.js",
+      "app/utils/simplecast.server.ts",
+      "app/utils/timing.server.ts",
+      "_abort-utils.server-Bx3f6jnJ.js",
+      "_cache.server-2JABZFe3.js",
+      "app/utils/env.server.ts",
+      "app/utils/session.server.ts",
+      "app/utils/prisma.server.ts",
+      "_fetch-with-timeout.server-BL1zZ7UJ.js",
+      "_markdown.server-j4UBNgbo.js"
+    ]
+  },
+  "app/routes/contact.tsx?__react-router-build-client-route": {
+    "file": "assets/contact-a_uGuniR.js",
+    "name": "contact",
+    "src": "app/routes/contact.tsx?__react-router-build-client-route",
+    "isEntry": true,
+    "imports": [
+      "_button-Afykt1z-.js",
+      "_form-elements-D3OfaKUp.js",
+      "_grid-Bsvu4qfo.js",
+      "_hero-section-BMV7UOik.js",
+      "_typography-DDpAXXrz.js",
+      "_images-re7rojUo.js",
+      "_actions.server-CjqzVMgA.js",
+      "_misc-FrBARr7d.js",
+      "_send-email.server-CJcSkZNj.js",
+      "_seo-4BdTaTzS.js",
+      "app/utils/session.server.ts",
+      "_root-DlWt0BM5.js",
+      "_misc-react-C2uRIOc8.js",
+      "_arrow-button-DdRHDpj_.js",
+      "_icons-M5kjgFpC.js",
+      "app/utils/env.server.ts",
+      "_markdown.server-j4UBNgbo.js",
+      "app/utils/prisma.server.ts",
+      "app/utils/timing.server.ts",
+      "_cloudinary-video-CwoAhjR_.js",
+      "_theme-D1p3-T7X.js",
+      "_external-links-C48RBC53.js",
+      "_promotification-v5y-pxqh.js",
+      "_spacer-CSktuGpg.js",
+      "_header-section-DFZoJrvW.js"
+    ]
+  },
+  "app/routes/courses.tsx?__react-router-build-client-route": {
+    "file": "assets/courses-DP34BRNZ.js",
+    "name": "courses",
+    "src": "app/routes/courses.tsx?__react-router-build-client-route",
+    "isEntry": true,
+    "imports": [
+      "_arrow-button-DdRHDpj_.js",
+      "_course-card-BJ7lfH9a.js",
+      "_grid-Bsvu4qfo.js",
+      "_hero-section-BMV7UOik.js",
+      "_testimonial-section-Dlqa73yc.js",
+      "_spacer-CSktuGpg.js",
+      "_typography-DDpAXXrz.js",
+      "_images-re7rojUo.js",
+      "_misc-FrBARr7d.js",
+      "_seo-4BdTaTzS.js",
+      "_testimonials.server-C1q15ty0.js",
+      "app/utils/timing.server.ts",
+      "_icons-M5kjgFpC.js",
+      "_theme-D1p3-T7X.js",
+      "_testimonial-card-C7C0WPVk.js",
+      "_cache.server-2JABZFe3.js",
+      "app/utils/env.server.ts",
+      "app/utils/session.server.ts",
+      "app/utils/prisma.server.ts",
+      "_github.server-CiCPbhra.js",
+      "_markdown.server-j4UBNgbo.js"
+    ]
+  },
+  "app/routes/credits.tsx?__react-router-build-client-route": {
+    "file": "assets/credits-DSW2QPVq.js",
+    "name": "credits",
+    "src": "app/routes/credits.tsx?__react-router-build-client-route",
+    "isEntry": true,
+    "imports": [
+      "_grid-Bsvu4qfo.js",
+      "_icons-M5kjgFpC.js",
+      "_button-Afykt1z-.js",
+      "_header-section-DFZoJrvW.js",
+      "_hero-section-BMV7UOik.js",
+      "_spacer-CSktuGpg.js",
+      "_typography-DDpAXXrz.js",
+      "_images-re7rojUo.js",
+      "_credits.server-Cu16pgE4.js",
+      "_external-links-C48RBC53.js",
+      "_misc-FrBARr7d.js",
+      "_seo-4BdTaTzS.js",
+      "_misc-react-C2uRIOc8.js",
+      "_arrow-button-DdRHDpj_.js",
+      "_cache.server-2JABZFe3.js",
+      "app/utils/env.server.ts",
+      "app/utils/session.server.ts",
+      "app/utils/prisma.server.ts",
+      "app/utils/timing.server.ts",
+      "_github.server-CiCPbhra.js"
+    ]
+  },
+  "app/routes/discord/_layout.tsx?__react-router-build-client-route": {
+    "file": "assets/_layout-CRUy7ZXM.js",
+    "name": "_layout",
+    "src": "app/routes/discord/_layout.tsx?__react-router-build-client-route",
+    "isEntry": true,
+    "imports": [
+      "_button-Afykt1z-.js",
+      "_feature-card-BVbTeXh_.js",
+      "_grid-Bsvu4qfo.js",
+      "_icons-M5kjgFpC.js",
+      "_course-section-CxtcjUTe.js",
+      "_header-section-DFZoJrvW.js",
+      "_hero-section-BMV7UOik.js",
+      "_testimonial-section-Dlqa73yc.js",
+      "_spacer-CSktuGpg.js",
+      "_typography-DDpAXXrz.js",
+      "_external-links-C48RBC53.js",
+      "_images-re7rojUo.js",
+      "_misc-react-C2uRIOc8.js",
+      "_seo-4BdTaTzS.js",
+      "_testimonials.server-C1q15ty0.js",
+      "app/utils/timing.server.ts",
+      "_root-DlWt0BM5.js",
+      "_misc-FrBARr7d.js",
+      "_course-card-BJ7lfH9a.js",
+      "_theme-D1p3-T7X.js",
+      "_arrow-button-DdRHDpj_.js",
+      "_testimonial-card-C7C0WPVk.js",
+      "_cache.server-2JABZFe3.js",
+      "app/utils/env.server.ts",
+      "app/utils/session.server.ts",
+      "app/utils/prisma.server.ts",
+      "_github.server-CiCPbhra.js",
+      "_markdown.server-j4UBNgbo.js",
+      "_cloudinary-video-CwoAhjR_.js",
+      "_form-elements-D3OfaKUp.js",
+      "_promotification-v5y-pxqh.js"
+    ]
+  },
+  "app/routes/discord/callback.tsx?__react-router-build-client-route": {
+    "file": "assets/callback-CKNQVi56.js",
+    "name": "callback",
+    "src": "app/routes/discord/callback.tsx?__react-router-build-client-route",
+    "isEntry": true,
+    "imports": [
+      "_arrow-button-DdRHDpj_.js",
+      "_form-elements-D3OfaKUp.js",
+      "_icons-M5kjgFpC.js",
+      "_external-links-C48RBC53.js",
+      "_kit.server-DZL11c9X.js",
+      "_discord.server-C7ZLZFlA.js",
+      "_misc-FrBARr7d.js",
+      "app/utils/session.server.ts",
+      "_root-DlWt0BM5.js",
+      "app/utils/user-info.server.ts",
+      "_typography-DDpAXXrz.js",
+      "app/utils/env.server.ts",
+      "app/utils/prisma.server.ts",
+      "app/utils/timing.server.ts",
+      "_misc-react-C2uRIOc8.js",
+      "_images-re7rojUo.js",
+      "_button-Afykt1z-.js",
+      "_grid-Bsvu4qfo.js",
+      "_cloudinary-video-CwoAhjR_.js",
+      "_theme-D1p3-T7X.js",
+      "_promotification-v5y-pxqh.js",
+      "_spacer-CSktuGpg.js",
+      "_seo-4BdTaTzS.js",
+      "_header-section-DFZoJrvW.js",
+      "_hero-section-BMV7UOik.js",
+      "_cache.server-2JABZFe3.js",
+      "_fetch-with-timeout.server-BL1zZ7UJ.js"
+    ]
+  },
+  "app/routes/discord/index.tsx?__react-router-build-client-route": {
+    "file": "assets/index-CYBO5gkj.js",
+    "name": "index",
+    "src": "app/routes/discord/index.tsx?__react-router-build-client-route",
+    "isEntry": true,
+    "imports": [
+      "_button-Afykt1z-.js",
+      "_external-links-C48RBC53.js",
+      "_misc-FrBARr7d.js",
+      "_root-DlWt0BM5.js",
+      "_misc-react-C2uRIOc8.js",
+      "_images-re7rojUo.js",
+      "_icons-M5kjgFpC.js",
+      "_typography-DDpAXXrz.js",
+      "_arrow-button-DdRHDpj_.js",
+      "_grid-Bsvu4qfo.js",
+      "_cloudinary-video-CwoAhjR_.js",
+      "_theme-D1p3-T7X.js",
+      "_form-elements-D3OfaKUp.js",
+      "_promotification-v5y-pxqh.js",
+      "_spacer-CSktuGpg.js",
+      "_seo-4BdTaTzS.js",
+      "_header-section-DFZoJrvW.js",
+      "_hero-section-BMV7UOik.js"
+    ]
+  },
+  "app/routes/forgot-password.tsx?__react-router-build-client-route": {
+    "file": "assets/forgot-password-DcwTbPCe.js",
+    "name": "forgot-password",
+    "src": "app/routes/forgot-password.tsx?__react-router-build-client-route",
+    "isEntry": true,
+    "imports": [
+      "_button-Afykt1z-.js",
+      "_form-elements-D3OfaKUp.js",
+      "_grid-Bsvu4qfo.js",
+      "_header-section-DFZoJrvW.js",
+      "_spacer-CSktuGpg.js",
+      "app/utils/login.server.ts",
+      "_password-reset.server-CRP-odIG.js",
+      "app/utils/prisma.server.ts",
+      "app/utils/session.server.ts",
+      "_misc-react-C2uRIOc8.js",
+      "_images-re7rojUo.js",
+      "_misc-FrBARr7d.js",
+      "_arrow-button-DdRHDpj_.js",
+      "_icons-M5kjgFpC.js",
+      "_typography-DDpAXXrz.js",
+      "app/utils/env.server.ts",
+      "_send-email.server-CJcSkZNj.js",
+      "_markdown.server-j4UBNgbo.js",
+      "_verification.server-Bj16Ic_9.js",
+      "app/utils/timing.server.ts"
+    ]
+  },
+  "app/routes/healthcheck.tsx?__react-router-build-client-route": {
+    "file": "assets/healthcheck-G2krb4fY.js",
+    "name": "healthcheck",
+    "src": "app/routes/healthcheck.tsx?__react-router-build-client-route",
+    "isEntry": true
+  },
+  "app/routes/index.tsx?__react-router-build-client-route": {
+    "file": "assets/index-D1q-7tUw.js",
+    "name": "index",
+    "src": "app/routes/index.tsx?__react-router-build-client-route",
+    "isEntry": true,
+    "imports": [
+      "_button-Afykt1z-.js",
+      "_root-DlWt0BM5.js",
+      "_problem-solution-section-pmW6rhro.js",
+      "_course-section-CxtcjUTe.js",
+      "_hero-section-BMV7UOik.js",
+      "_spacer-CSktuGpg.js",
+      "_images-re7rojUo.js",
+      "_blog.server-B6K4ppE_.js",
+      "_mdx.server-VXH_XE_2.js",
+      "_misc-react-C2uRIOc8.js",
+      "app/utils/session.server.ts",
+      "app/utils/timing.server.ts",
+      "_misc-FrBARr7d.js",
+      "_icons-M5kjgFpC.js",
+      "_typography-DDpAXXrz.js",
+      "_arrow-button-DdRHDpj_.js",
+      "_grid-Bsvu4qfo.js",
+      "_cloudinary-video-CwoAhjR_.js",
+      "_theme-D1p3-T7X.js",
+      "_form-elements-D3OfaKUp.js",
+      "_external-links-C48RBC53.js",
+      "_promotification-v5y-pxqh.js",
+      "_seo-4BdTaTzS.js",
+      "_header-section-DFZoJrvW.js",
+      "_fullscreen-yt-embed-W7rSb4jy.js",
+      "_course-card-BJ7lfH9a.js",
+      "_cache.server-2JABZFe3.js",
+      "app/utils/env.server.ts",
+      "app/utils/client.server.ts",
+      "_discord.server-C7ZLZFlA.js",
+      "app/utils/prisma.server.ts",
+      "_fetch-with-timeout.server-BL1zZ7UJ.js",
+      "_github.server-CiCPbhra.js",
+      "_markdown.server-j4UBNgbo.js"
+    ]
+  },
+  "app/routes/index1.tsx?__react-router-build-client-route": {
+    "file": "assets/index1-C1fk3q6l.js",
+    "name": "index1",
+    "src": "app/routes/index1.tsx?__react-router-build-client-route",
+    "isEntry": true,
+    "imports": [
+      "_button-Afykt1z-.js",
+      "_root-DlWt0BM5.js",
+      "_problem-solution-section-pmW6rhro.js",
+      "_course-section-CxtcjUTe.js",
+      "_hero-section-BMV7UOik.js",
+      "_spacer-CSktuGpg.js",
+      "_images-re7rojUo.js",
+      "_blog.server-B6K4ppE_.js",
+      "_mdx.server-VXH_XE_2.js",
+      "_misc-react-C2uRIOc8.js",
+      "app/utils/session.server.ts",
+      "app/utils/timing.server.ts",
+      "_misc-FrBARr7d.js",
+      "_icons-M5kjgFpC.js",
+      "_typography-DDpAXXrz.js",
+      "_arrow-button-DdRHDpj_.js",
+      "_grid-Bsvu4qfo.js",
+      "_cloudinary-video-CwoAhjR_.js",
+      "_theme-D1p3-T7X.js",
+      "_form-elements-D3OfaKUp.js",
+      "_external-links-C48RBC53.js",
+      "_promotification-v5y-pxqh.js",
+      "_seo-4BdTaTzS.js",
+      "_header-section-DFZoJrvW.js",
+      "_fullscreen-yt-embed-W7rSb4jy.js",
+      "_course-card-BJ7lfH9a.js",
+      "_cache.server-2JABZFe3.js",
+      "app/utils/env.server.ts",
+      "app/utils/client.server.ts",
+      "_discord.server-C7ZLZFlA.js",
+      "app/utils/prisma.server.ts",
+      "_fetch-with-timeout.server-BL1zZ7UJ.js",
+      "_github.server-CiCPbhra.js",
+      "_markdown.server-j4UBNgbo.js"
+    ]
+  },
+  "app/routes/kody.tsx?__react-router-build-client-route": {
+    "file": "assets/kody-BWBk1Buo.js",
+    "name": "kody",
+    "src": "app/routes/kody.tsx?__react-router-build-client-route",
+    "isEntry": true,
+    "imports": [
+      "_hero-section-BMV7UOik.js",
+      "_typography-DDpAXXrz.js",
+      "_images-re7rojUo.js",
+      "_misc-FrBARr7d.js",
+      "_root-DlWt0BM5.js",
+      "_arrow-button-DdRHDpj_.js",
+      "_icons-M5kjgFpC.js",
+      "_grid-Bsvu4qfo.js",
+      "_misc-react-C2uRIOc8.js",
+      "_button-Afykt1z-.js",
+      "_cloudinary-video-CwoAhjR_.js",
+      "_theme-D1p3-T7X.js",
+      "_form-elements-D3OfaKUp.js",
+      "_external-links-C48RBC53.js",
+      "_promotification-v5y-pxqh.js",
+      "_spacer-CSktuGpg.js",
+      "_seo-4BdTaTzS.js",
+      "_header-section-DFZoJrvW.js"
+    ]
+  },
+  "app/routes/login.tsx?__react-router-build-client-route": {
+    "file": "assets/login-TMqlDH_r.js",
+    "name": "login",
+    "src": "app/routes/login.tsx?__react-router-build-client-route",
+    "isEntry": true,
+    "imports": [
+      "_button-Afykt1z-.js",
+      "_form-elements-D3OfaKUp.js",
+      "_grid-Bsvu4qfo.js",
+      "_icons-M5kjgFpC.js",
+      "_hero-section-BMV7UOik.js",
+      "_typography-DDpAXXrz.js",
+      "_images-re7rojUo.js",
+      "app/utils/client.server.ts",
+      "app/utils/login.server.ts",
+      "_misc-FrBARr7d.js",
+      "_password.server-trgexp8K.js",
+      "app/utils/prisma.server.ts",
+      "_seo-4BdTaTzS.js",
+      "app/utils/session.server.ts",
+      "_misc-react-C2uRIOc8.js",
+      "_arrow-button-DdRHDpj_.js",
+      "app/utils/env.server.ts",
+      "_fetch-with-timeout.server-BL1zZ7UJ.js",
+      "app/utils/timing.server.ts"
+    ]
+  },
+  "app/routes/magic.tsx?__react-router-build-client-route": {
+    "file": "assets/magic-BDhyr3eI.js",
+    "name": "magic",
+    "src": "app/routes/magic.tsx?__react-router-build-client-route",
+    "isEntry": true,
+    "imports": [
+      "app/utils/login.server.ts",
+      "app/utils/env.server.ts"
+    ]
+  },
+  "app/routes/mcp/index.ts?__react-router-build-client-route": {
+    "file": "assets/index-Ci_vdunl.js",
+    "name": "index",
+    "src": "app/routes/mcp/index.ts?__react-router-build-client-route",
+    "isEntry": true,
+    "imports": [
+      "app/utils/session.server.ts",
+      "_kit.server-DZL11c9X.js",
+      "_blog.server-B6K4ppE_.js",
+      "_mdx.server-VXH_XE_2.js",
+      "_misc-FrBARr7d.js",
+      "app/utils/prisma.server.ts",
+      "_search.server-Ch2syzfw.js",
+      "app/utils/simplecast.server.ts",
+      "app/utils/env.server.ts",
+      "app/utils/timing.server.ts",
+      "_cache.server-2JABZFe3.js",
+      "app/utils/client.server.ts",
+      "_discord.server-C7ZLZFlA.js",
+      "_root-DlWt0BM5.js",
+      "_misc-react-C2uRIOc8.js",
+      "_images-re7rojUo.js",
+      "_icons-M5kjgFpC.js",
+      "_typography-DDpAXXrz.js",
+      "_arrow-button-DdRHDpj_.js",
+      "_button-Afykt1z-.js",
+      "_grid-Bsvu4qfo.js",
+      "_cloudinary-video-CwoAhjR_.js",
+      "_theme-D1p3-T7X.js",
+      "_form-elements-D3OfaKUp.js",
+      "_external-links-C48RBC53.js",
+      "_promotification-v5y-pxqh.js",
+      "_spacer-CSktuGpg.js",
+      "_seo-4BdTaTzS.js",
+      "_header-section-DFZoJrvW.js",
+      "_hero-section-BMV7UOik.js",
+      "_fetch-with-timeout.server-BL1zZ7UJ.js",
+      "_github.server-CiCPbhra.js",
+      "_markdown.server-j4UBNgbo.js",
+      "_abort-utils.server-Bx3f6jnJ.js"
+    ]
+  },
+  "app/routes/me/_layout.tsx?__react-router-build-client-route": {
+    "file": "assets/_layout-9uqLcH6x.js",
+    "name": "_layout",
+    "src": "app/routes/me/_layout.tsx?__react-router-build-client-route",
+    "isEntry": true,
+    "imports": [
+      "_button-Afykt1z-.js",
+      "_form-elements-D3OfaKUp.js",
+      "_grid-Bsvu4qfo.js",
+      "_icons-M5kjgFpC.js",
+      "_spacer-CSktuGpg.js",
+      "_typography-DDpAXXrz.js",
+      "_images-re7rojUo.js",
+      "_favorite-k_MShDQQ.js",
+      "_actions.server-CjqzVMgA.js",
+      "_call-kent-BLqBomXF.js",
+      "_chats-with-kent-CLFQh3Ye.js",
+      "_mdx.server-VXH_XE_2.js",
+      "_misc-FrBARr7d.js",
+      "_onboarding-DgSLVzAX.js",
+      "app/utils/prisma.server.ts",
+      "_seo-4BdTaTzS.js",
+      "app/utils/session.server.ts",
+      "app/utils/simplecast.server.ts",
+      "_talks.server-BPtXW1Vn.js",
+      "app/utils/timing.server.ts",
+      "app/utils/transistor.server.ts",
+      "_root-DlWt0BM5.js",
+      "app/utils/user-info.server.ts",
+      "_misc-react-C2uRIOc8.js",
+      "_cache.server-2JABZFe3.js",
+      "app/utils/env.server.ts",
+      "_fetch-with-timeout.server-BL1zZ7UJ.js",
+      "_github.server-CiCPbhra.js",
+      "_markdown.server-j4UBNgbo.js",
+      "_abort-utils.server-Bx3f6jnJ.js",
+      "_arrow-button-DdRHDpj_.js",
+      "_cloudinary-video-CwoAhjR_.js",
+      "_theme-D1p3-T7X.js",
+      "_external-links-C48RBC53.js",
+      "_promotification-v5y-pxqh.js",
+      "_header-section-DFZoJrvW.js",
+      "_hero-section-BMV7UOik.js",
+      "_kit.server-DZL11c9X.js",
+      "_discord.server-C7ZLZFlA.js"
+    ]
+  },
+  "app/routes/me/download[.]json.tsx?__react-router-build-client-route": {
+    "file": "assets/download_._json-BU90xqx9.js",
+    "name": "download_._json",
+    "src": "app/routes/me/download[.]json.tsx?__react-router-build-client-route",
+    "isEntry": true,
+    "imports": [
+      "app/utils/prisma.server.ts",
+      "app/utils/session.server.ts",
+      "app/utils/user-info.server.ts",
+      "app/utils/env.server.ts",
+      "app/utils/timing.server.ts",
+      "_images-re7rojUo.js",
+      "_misc-FrBARr7d.js",
+      "_kit.server-DZL11c9X.js",
+      "_cache.server-2JABZFe3.js",
+      "_discord.server-C7ZLZFlA.js",
+      "_fetch-with-timeout.server-BL1zZ7UJ.js",
+      "_misc-react-C2uRIOc8.js"
+    ]
+  },
+  "app/routes/me_.admin.tsx?__react-router-build-client-route": {
+    "file": "assets/me_.admin-CakJgWUY.js",
+    "name": "me_.admin",
+    "src": "app/routes/me_.admin.tsx?__react-router-build-client-route",
+    "isEntry": true,
+    "imports": [
+      "_button-Afykt1z-.js",
+      "_form-elements-D3OfaKUp.js",
+      "_grid-Bsvu4qfo.js",
+      "_icons-M5kjgFpC.js",
+      "_typography-DDpAXXrz.js",
+      "_misc-react-C2uRIOc8.js",
+      "app/utils/prisma.server.ts",
+      "app/utils/session.server.ts",
+      "_misc-FrBARr7d.js",
+      "_images-re7rojUo.js",
+      "app/utils/env.server.ts",
+      "app/utils/timing.server.ts"
+    ]
+  },
+  "app/routes/me_.passkeys.tsx?__react-router-build-client-route": {
+    "file": "assets/me_.passkeys-zGHEAuMz.js",
+    "name": "me_.passkeys",
+    "src": "app/routes/me_.passkeys.tsx?__react-router-build-client-route",
+    "isEntry": true,
+    "imports": [
+      "_button-Afykt1z-.js",
+      "app/utils/prisma.server.ts",
+      "app/utils/session.server.ts",
+      "_misc-react-C2uRIOc8.js",
+      "_images-re7rojUo.js",
+      "_misc-FrBARr7d.js",
+      "app/utils/env.server.ts",
+      "app/utils/timing.server.ts"
+    ]
+  },
+  "app/routes/me_.password.tsx?__react-router-build-client-route": {
+    "file": "assets/me_.password-_WlEhXCg.js",
+    "name": "me_.password",
+    "src": "app/routes/me_.password.tsx?__react-router-build-client-route",
+    "isEntry": true,
+    "imports": [
+      "_button-Afykt1z-.js",
+      "_form-elements-D3OfaKUp.js",
+      "_grid-Bsvu4qfo.js",
+      "_header-section-DFZoJrvW.js",
+      "_spacer-CSktuGpg.js",
+      "_password.server-trgexp8K.js",
+      "app/utils/prisma.server.ts",
+      "app/utils/session.server.ts",
+      "_misc-react-C2uRIOc8.js",
+      "_images-re7rojUo.js",
+      "_misc-FrBARr7d.js",
+      "_arrow-button-DdRHDpj_.js",
+      "_icons-M5kjgFpC.js",
+      "_typography-DDpAXXrz.js",
+      "_fetch-with-timeout.server-BL1zZ7UJ.js",
+      "app/utils/env.server.ts",
+      "app/utils/timing.server.ts"
+    ]
+  },
+  "app/routes/oauth.authorize.tsx?__react-router-build-client-route": {
+    "file": "assets/oauth.authorize-JzwEAjti.js",
+    "name": "oauth.authorize",
+    "src": "app/routes/oauth.authorize.tsx?__react-router-build-client-route",
+    "isEntry": true,
+    "imports": [
+      "_button-Afykt1z-.js",
+      "_misc-react-C2uRIOc8.js",
+      "_images-re7rojUo.js",
+      "_misc-FrBARr7d.js"
+    ],
+    "dynamicImports": [
+      "app/utils/session.server.ts",
+      "app/utils/session.server.ts",
+      "app/utils/env.server.ts"
+    ]
+  },
+  "app/routes/refresh-commit-sha[.]json.tsx?__react-router-build-client-route": {
+    "file": "assets/refresh-commit-sha_._json-BOGfp_cZ.js",
+    "name": "refresh-commit-sha_._json",
+    "src": "app/routes/refresh-commit-sha[.]json.tsx?__react-router-build-client-route",
+    "isEntry": true,
+    "imports": [
+      "_cache.server-2JABZFe3.js",
+      "_refresh-cache-LQONPSFF.js",
+      "app/utils/env.server.ts",
+      "app/utils/session.server.ts",
+      "app/utils/prisma.server.ts",
+      "app/utils/timing.server.ts",
+      "_credits.server-Cu16pgE4.js",
+      "_github.server-CiCPbhra.js",
+      "_misc-FrBARr7d.js",
+      "_mdx.server-VXH_XE_2.js",
+      "_fetch-with-timeout.server-BL1zZ7UJ.js",
+      "_markdown.server-j4UBNgbo.js",
+      "_resume.server-BRNf3SP6.js",
+      "_talks.server-BPtXW1Vn.js",
+      "_testimonials.server-C1q15ty0.js"
+    ]
+  },
+  "app/routes/reset-password.tsx?__react-router-build-client-route": {
+    "file": "assets/reset-password-DCwgk20C.js",
+    "name": "reset-password",
+    "src": "app/routes/reset-password.tsx?__react-router-build-client-route",
+    "isEntry": true,
+    "imports": [
+      "_button-Afykt1z-.js",
+      "_form-elements-D3OfaKUp.js",
+      "_grid-Bsvu4qfo.js",
+      "_header-section-DFZoJrvW.js",
+      "_spacer-CSktuGpg.js",
+      "app/utils/client.server.ts",
+      "app/utils/login.server.ts",
+      "_password-reset.server-CRP-odIG.js",
+      "_password.server-trgexp8K.js",
+      "app/utils/prisma.server.ts",
+      "app/utils/session.server.ts",
+      "_verification.server-Bj16Ic_9.js",
+      "_misc-react-C2uRIOc8.js",
+      "_images-re7rojUo.js",
+      "_misc-FrBARr7d.js",
+      "_arrow-button-DdRHDpj_.js",
+      "_icons-M5kjgFpC.js",
+      "_typography-DDpAXXrz.js",
+      "app/utils/env.server.ts",
+      "_send-email.server-CJcSkZNj.js",
+      "_markdown.server-j4UBNgbo.js",
+      "_fetch-with-timeout.server-BL1zZ7UJ.js",
+      "app/utils/timing.server.ts"
+    ]
+  },
+  "app/routes/resources/cache.lru.$cacheKey.ts?__react-router-build-client-route": {
+    "file": "assets/cache.lru._cacheKey-BOPGjF3a.js",
+    "name": "cache.lru._cacheKey",
+    "src": "app/routes/resources/cache.lru.$cacheKey.ts?__react-router-build-client-route",
+    "isEntry": true,
+    "imports": [
+      "_cache.server-2JABZFe3.js",
+      "app/utils/session.server.ts",
+      "app/utils/env.server.ts",
+      "app/utils/timing.server.ts",
+      "app/utils/prisma.server.ts"
+    ]
+  },
+  "app/routes/resources/cache.sqlite.ts?__react-router-build-client-route": {
+    "file": "assets/cache.sqlite-DGDRMyrX.js",
+    "name": "cache.sqlite",
+    "src": "app/routes/resources/cache.sqlite.ts?__react-router-build-client-route",
+    "isEntry": true,
+    "imports": [
+      "_cache.server-2JABZFe3.js",
+      "app/utils/env.server.ts",
+      "app/utils/session.server.ts",
+      "app/utils/prisma.server.ts",
+      "app/utils/timing.server.ts"
+    ]
+  },
+  "app/routes/resources/cache.sqlite_.$cacheKey.ts?__react-router-build-client-route": {
+    "file": "assets/cache.sqlite_._cacheKey-C0_OWjVT.js",
+    "name": "cache.sqlite_._cacheKey",
+    "src": "app/routes/resources/cache.sqlite_.$cacheKey.ts?__react-router-build-client-route",
+    "isEntry": true,
+    "imports": [
+      "_cache.server-2JABZFe3.js",
+      "app/utils/session.server.ts",
+      "app/utils/env.server.ts",
+      "app/utils/timing.server.ts",
+      "app/utils/prisma.server.ts"
+    ]
+  },
+  "app/routes/resources/calls/call-audio.ts?__react-router-build-client-route": {
+    "file": "assets/call-audio-BMkA_08R.js",
+    "name": "call-audio",
+    "src": "app/routes/resources/calls/call-audio.ts?__react-router-build-client-route",
+    "isEntry": true,
+    "imports": [
+      "app/utils/call-kent-audio-storage.server.ts",
+      "app/utils/prisma.server.ts",
+      "app/utils/session.server.ts",
+      "app/utils/env.server.ts",
+      "app/utils/timing.server.ts"
+    ]
+  },
+  "app/routes/resources/calls/draft-episode-audio.ts?__react-router-build-client-route": {
+    "file": "assets/draft-episode-audio-CDznDaA2.js",
+    "name": "draft-episode-audio",
+    "src": "app/routes/resources/calls/draft-episode-audio.ts?__react-router-build-client-route",
+    "isEntry": true,
+    "imports": [
+      "_draft-audio-response.server-nFhjH29b.js",
+      "app/utils/prisma.server.ts",
+      "app/utils/session.server.ts",
+      "app/utils/call-kent-audio-storage.server.ts",
+      "app/utils/env.server.ts",
+      "app/utils/timing.server.ts"
+    ]
+  },
+  "app/routes/resources/calls/draft-response-audio.ts?__react-router-build-client-route": {
+    "file": "assets/draft-response-audio-B2rj71hb.js",
+    "name": "draft-response-audio",
+    "src": "app/routes/resources/calls/draft-response-audio.ts?__react-router-build-client-route",
+    "isEntry": true,
+    "imports": [
+      "_draft-audio-response.server-nFhjH29b.js",
+      "app/utils/prisma.server.ts",
+      "app/utils/session.server.ts",
+      "app/utils/call-kent-audio-storage.server.ts",
+      "app/utils/env.server.ts",
+      "app/utils/timing.server.ts"
+    ]
+  },
+  "app/routes/resources/calls/draft-status.ts?__react-router-build-client-route": {
+    "file": "assets/draft-status--f46Gywo.js",
+    "name": "draft-status",
+    "src": "app/routes/resources/calls/draft-status.ts?__react-router-build-client-route",
+    "isEntry": true,
+    "imports": [
+      "app/utils/prisma.server.ts",
+      "app/utils/session.server.ts",
+      "app/utils/env.server.ts",
+      "app/utils/timing.server.ts"
+    ]
+  },
+  "app/routes/resources/calls/episode-audio-callback.ts?__react-router-build-client-route": {
+    "file": "assets/episode-audio-callback-DRKCI6P_.js",
+    "name": "episode-audio-callback",
+    "src": "app/routes/resources/calls/episode-audio-callback.ts?__react-router-build-client-route",
+    "isEntry": true,
+    "imports": [
+      "app/utils/call-kent-audio-storage.server.ts",
+      "_call-kent-caller-transcript.server-C2vltZ53.js",
+      "_cloudflare-ai-utils.server-Cz-KPybL.js",
+      "app/utils/env.server.ts",
+      "_misc-FrBARr7d.js",
+      "app/utils/prisma.server.ts",
+      "app/utils/timing.server.ts"
+    ]
+  },
+  "app/routes/resources/calls/save.tsx?__react-router-build-client-route": {
+    "file": "assets/save-BqkjcmS8.js",
+    "name": "save",
+    "src": "app/routes/resources/calls/save.tsx?__react-router-build-client-route",
+    "isEntry": true,
+    "imports": [
+      "app/utils/call-kent-audio-storage.server.ts",
+      "_call-kent-caller-transcript.server-C2vltZ53.js",
+      "app/utils/env.server.ts",
+      "_misc-FrBARr7d.js",
+      "_call-kent-BLqBomXF.js",
+      "_discord.server-C7ZLZFlA.js",
+      "_markdown.server-j4UBNgbo.js",
+      "app/utils/prisma.server.ts",
+      "_send-email.server-CJcSkZNj.js",
+      "app/utils/session.server.ts",
+      "_root-DlWt0BM5.js",
+      "app/utils/transistor.server.ts",
+      "_cloudflare-ai-utils.server-Cz-KPybL.js",
+      "_images-re7rojUo.js",
+      "app/utils/timing.server.ts",
+      "_misc-react-C2uRIOc8.js",
+      "_icons-M5kjgFpC.js",
+      "_typography-DDpAXXrz.js",
+      "_arrow-button-DdRHDpj_.js",
+      "_button-Afykt1z-.js",
+      "_grid-Bsvu4qfo.js",
+      "_cloudinary-video-CwoAhjR_.js",
+      "_theme-D1p3-T7X.js",
+      "_form-elements-D3OfaKUp.js",
+      "_external-links-C48RBC53.js",
+      "_promotification-v5y-pxqh.js",
+      "_spacer-CSktuGpg.js",
+      "_seo-4BdTaTzS.js",
+      "_header-section-DFZoJrvW.js",
+      "_hero-section-BMV7UOik.js",
+      "_abort-utils.server-Bx3f6jnJ.js",
+      "_cache.server-2JABZFe3.js",
+      "app/utils/user-info.server.ts",
+      "_kit.server-DZL11c9X.js",
+      "_fetch-with-timeout.server-BL1zZ7UJ.js"
+    ]
+  },
+  "app/routes/resources/calls/text-to-speech.tsx?__react-router-build-client-route": {
+    "file": "assets/text-to-speech-BR77xuvC.js",
+    "name": "text-to-speech",
+    "src": "app/routes/resources/calls/text-to-speech.tsx?__react-router-build-client-route",
+    "isEntry": true,
+    "imports": [
+      "_text-to-speech-Br17YJhq.js",
+      "_button-Afykt1z-.js",
+      "_misc-react-C2uRIOc8.js",
+      "_images-re7rojUo.js",
+      "_misc-FrBARr7d.js",
+      "_character-countdown-D-g85829.js",
+      "_form-elements-D3OfaKUp.js",
+      "_typography-DDpAXXrz.js",
+      "_cloudflare-ai-utils.server-Cz-KPybL.js",
+      "app/utils/env.server.ts",
+      "app/utils/session.server.ts",
+      "app/utils/prisma.server.ts",
+      "app/utils/timing.server.ts"
+    ]
+  },
+  "app/routes/resources/favorite.tsx?__react-router-build-client-route": {
+    "file": "assets/favorite-Cjq9m4c9.js",
+    "name": "favorite",
+    "src": "app/routes/resources/favorite.tsx?__react-router-build-client-route",
+    "isEntry": true,
+    "imports": [
+      "_favorite-k_MShDQQ.js",
+      "_icons-M5kjgFpC.js",
+      "_misc-FrBARr7d.js",
+      "_root-DlWt0BM5.js",
+      "_misc-react-C2uRIOc8.js",
+      "_images-re7rojUo.js",
+      "_typography-DDpAXXrz.js",
+      "_arrow-button-DdRHDpj_.js",
+      "_button-Afykt1z-.js",
+      "_grid-Bsvu4qfo.js",
+      "_cloudinary-video-CwoAhjR_.js",
+      "_theme-D1p3-T7X.js",
+      "_form-elements-D3OfaKUp.js",
+      "_external-links-C48RBC53.js",
+      "_promotification-v5y-pxqh.js",
+      "_spacer-CSktuGpg.js",
+      "_seo-4BdTaTzS.js",
+      "_header-section-DFZoJrvW.js",
+      "_hero-section-BMV7UOik.js"
+    ]
+  },
+  "app/routes/resources/heapsnapshot.ts?__react-router-build-client-route": {
+    "file": "assets/heapsnapshot-DF6xD1kT.js",
+    "name": "heapsnapshot",
+    "src": "app/routes/resources/heapsnapshot.ts?__react-router-build-client-route",
+    "isEntry": true,
+    "imports": [
+      "_misc-FrBARr7d.js",
+      "app/utils/session.server.ts",
+      "app/utils/env.server.ts",
+      "app/utils/prisma.server.ts",
+      "app/utils/timing.server.ts"
+    ]
+  },
+  "app/routes/resources/lookout.ts?__react-router-build-client-route": {
+    "file": "assets/lookout-D28_h1MY.js",
+    "name": "lookout",
+    "src": "app/routes/resources/lookout.ts?__react-router-build-client-route",
+    "isEntry": true,
+    "imports": [
+      "app/utils/env.server.ts"
+    ]
+  },
+  "app/routes/resources/promotification.tsx?__react-router-build-client-route": {
+    "file": "assets/promotification-AqYn04LP.js",
+    "name": "promotification",
+    "src": "app/routes/resources/promotification.tsx?__react-router-build-client-route",
+    "isEntry": true,
+    "imports": [
+      "_promotification-v5y-pxqh.js",
+      "_button-Afykt1z-.js",
+      "_misc-react-C2uRIOc8.js",
+      "_images-re7rojUo.js",
+      "_misc-FrBARr7d.js",
+      "_icons-M5kjgFpC.js"
+    ]
+  },
+  "app/routes/resources/search.ts?__react-router-build-client-route": {
+    "file": "assets/search-DLjaXjZA.js",
+    "name": "search",
+    "src": "app/routes/resources/search.ts?__react-router-build-client-route",
+    "isEntry": true,
+    "imports": [
+      "_search.server-Ch2syzfw.js",
+      "_misc-FrBARr7d.js",
+      "_cache.server-2JABZFe3.js",
+      "app/utils/env.server.ts",
+      "app/utils/session.server.ts",
+      "app/utils/prisma.server.ts",
+      "app/utils/timing.server.ts",
+      "_images-re7rojUo.js"
+    ]
+  },
+  "app/routes/resources/webauthn/generate-authentication-options.ts?__react-router-build-client-route": {
+    "file": "assets/generate-authentication-options-C6kDAYJp.js",
+    "name": "generate-authentication-options",
+    "src": "app/routes/resources/webauthn/generate-authentication-options.ts?__react-router-build-client-route",
+    "isEntry": true,
+    "imports": [
+      "_webauthn.server-BS0Q3EyX.js",
+      "app/utils/env.server.ts",
+      "_misc-FrBARr7d.js"
+    ]
+  },
+  "app/routes/resources/webauthn/generate-registration-options.ts?__react-router-build-client-route": {
+    "file": "assets/generate-registration-options-uLL9y-1P.js",
+    "name": "generate-registration-options",
+    "src": "app/routes/resources/webauthn/generate-registration-options.ts?__react-router-build-client-route",
+    "isEntry": true,
+    "imports": [
+      "app/utils/prisma.server.ts",
+      "app/utils/session.server.ts",
+      "_webauthn.server-BS0Q3EyX.js",
+      "app/utils/env.server.ts",
+      "app/utils/timing.server.ts",
+      "_misc-FrBARr7d.js"
+    ]
+  },
+  "app/routes/resources/webauthn/verify-authentication.ts?__react-router-build-client-route": {
+    "file": "assets/verify-authentication-3T5UonFU.js",
+    "name": "verify-authentication",
+    "src": "app/routes/resources/webauthn/verify-authentication.ts?__react-router-build-client-route",
+    "isEntry": true,
+    "imports": [
+      "app/utils/login.server.ts",
+      "app/utils/prisma.server.ts",
+      "app/utils/session.server.ts",
+      "_webauthn.server-BS0Q3EyX.js",
+      "app/utils/env.server.ts",
+      "app/utils/timing.server.ts",
+      "_misc-FrBARr7d.js"
+    ]
+  },
+  "app/routes/resources/webauthn/verify-registration.ts?__react-router-build-client-route": {
+    "file": "assets/verify-registration-Q5F1_pbu.js",
+    "name": "verify-registration",
+    "src": "app/routes/resources/webauthn/verify-registration.ts?__react-router-build-client-route",
+    "isEntry": true,
+    "imports": [
+      "_misc-FrBARr7d.js",
+      "app/utils/prisma.server.ts",
+      "app/utils/session.server.ts",
+      "_webauthn.server-BS0Q3EyX.js",
+      "app/utils/env.server.ts",
+      "app/utils/timing.server.ts"
+    ]
+  },
+  "app/routes/resume.tsx?__react-router-build-client-route": {
+    "file": "assets/resume-E79qqN6d.js",
+    "name": "resume",
+    "src": "app/routes/resume.tsx?__react-router-build-client-route",
+    "isEntry": true,
+    "imports": [
+      "_button-Afykt1z-.js",
+      "_grid-Bsvu4qfo.js",
+      "_typography-DDpAXXrz.js",
+      "_external-links-C48RBC53.js",
+      "_resume.server-BRNf3SP6.js",
+      "_misc-react-C2uRIOc8.js",
+      "_images-re7rojUo.js",
+      "_misc-FrBARr7d.js",
+      "_cache.server-2JABZFe3.js",
+      "app/utils/env.server.ts",
+      "app/utils/session.server.ts",
+      "app/utils/prisma.server.ts",
+      "app/utils/timing.server.ts",
+      "_github.server-CiCPbhra.js"
+    ],
+    "assets": [
+      "assets/resume-CSC5AhrI.css"
+    ]
+  },
+  "app/routes/s.$query.tsx?__react-router-build-client-route": {
+    "file": "assets/s._query-DY9ttKYV.js",
+    "name": "s._query",
+    "src": "app/routes/s.$query.tsx?__react-router-build-client-route",
+    "isEntry": true
+  },
+  "app/routes/search.admin.tsx?__react-router-build-client-route": {
+    "file": "assets/search.admin-C9cpCMW1.js",
+    "name": "search.admin",
+    "src": "app/routes/search.admin.tsx?__react-router-build-client-route",
+    "isEntry": true,
+    "imports": [
+      "_button-Afykt1z-.js",
+      "_form-elements-D3OfaKUp.js",
+      "_grid-Bsvu4qfo.js",
+      "_typography-DDpAXXrz.js",
+      "_misc-react-C2uRIOc8.js",
+      "app/utils/env.server.ts",
+      "app/utils/session.server.ts",
+      "_misc-FrBARr7d.js",
+      "_images-re7rojUo.js",
+      "app/utils/prisma.server.ts",
+      "app/utils/timing.server.ts"
+    ]
+  },
+  "app/routes/search.tsx?__react-router-build-client-route": {
+    "file": "assets/search-5dZi4dNb.js",
+    "name": "search",
+    "src": "app/routes/search.tsx?__react-router-build-client-route",
+    "isEntry": true,
+    "imports": [
+      "_button-Afykt1z-.js",
+      "_form-elements-D3OfaKUp.js",
+      "_grid-Bsvu4qfo.js",
+      "_hero-section-BMV7UOik.js",
+      "_spacer-CSktuGpg.js",
+      "_typography-DDpAXXrz.js",
+      "_images-re7rojUo.js",
+      "_misc-react-C2uRIOc8.js",
+      "_search.server-Ch2syzfw.js",
+      "_misc-FrBARr7d.js",
+      "_arrow-button-DdRHDpj_.js",
+      "_icons-M5kjgFpC.js",
+      "_cache.server-2JABZFe3.js",
+      "app/utils/env.server.ts",
+      "app/utils/session.server.ts",
+      "app/utils/prisma.server.ts",
+      "app/utils/timing.server.ts"
+    ]
+  },
+  "app/routes/signup.tsx?__react-router-build-client-route": {
+    "file": "assets/signup-Cv_FQ3HG.js",
+    "name": "signup",
+    "src": "app/routes/signup.tsx?__react-router-build-client-route",
+    "isEntry": true,
+    "imports": [
+      "_button-Afykt1z-.js",
+      "_form-elements-D3OfaKUp.js",
+      "_grid-Bsvu4qfo.js",
+      "_icons-M5kjgFpC.js",
+      "_header-section-DFZoJrvW.js",
+      "_spacer-CSktuGpg.js",
+      "_typography-DDpAXXrz.js",
+      "_images-re7rojUo.js",
+      "_kit.server-DZL11c9X.js",
+      "app/utils/client.server.ts",
+      "app/utils/login.server.ts",
+      "_misc-FrBARr7d.js",
+      "_onboarding-DgSLVzAX.js",
+      "_password.server-trgexp8K.js",
+      "app/utils/prisma.server.ts",
+      "_send-email.server-CJcSkZNj.js",
+      "app/utils/session.server.ts",
+      "_root-DlWt0BM5.js",
+      "_verification.server-Bj16Ic_9.js",
+      "_misc-react-C2uRIOc8.js",
+      "_arrow-button-DdRHDpj_.js",
+      "app/utils/env.server.ts",
+      "_fetch-with-timeout.server-BL1zZ7UJ.js",
+      "app/utils/timing.server.ts",
+      "_markdown.server-j4UBNgbo.js",
+      "_cloudinary-video-CwoAhjR_.js",
+      "_theme-D1p3-T7X.js",
+      "_external-links-C48RBC53.js",
+      "_promotification-v5y-pxqh.js",
+      "_seo-4BdTaTzS.js",
+      "_hero-section-BMV7UOik.js"
+    ]
+  },
+  "app/routes/subscribe.tsx?__react-router-build-client-route": {
+    "file": "assets/subscribe-BWGq6WtV.js",
+    "name": "subscribe",
+    "src": "app/routes/subscribe.tsx?__react-router-build-client-route",
+    "isEntry": true,
+    "imports": [
+      "_button-Afykt1z-.js",
+      "_grid-Bsvu4qfo.js",
+      "_icons-M5kjgFpC.js",
+      "_root-DlWt0BM5.js",
+      "_hero-section-BMV7UOik.js",
+      "_typography-DDpAXXrz.js",
+      "_images-re7rojUo.js",
+      "_blog.server-B6K4ppE_.js",
+      "_misc-FrBARr7d.js",
+      "_seo-4BdTaTzS.js",
+      "app/utils/timing.server.ts",
+      "_misc-react-C2uRIOc8.js",
+      "_arrow-button-DdRHDpj_.js",
+      "_cloudinary-video-CwoAhjR_.js",
+      "_theme-D1p3-T7X.js",
+      "_form-elements-D3OfaKUp.js",
+      "_external-links-C48RBC53.js",
+      "_promotification-v5y-pxqh.js",
+      "_spacer-CSktuGpg.js",
+      "_header-section-DFZoJrvW.js",
+      "_cache.server-2JABZFe3.js",
+      "app/utils/env.server.ts",
+      "app/utils/session.server.ts",
+      "app/utils/prisma.server.ts",
+      "app/utils/client.server.ts",
+      "_discord.server-C7ZLZFlA.js",
+      "_mdx.server-VXH_XE_2.js",
+      "_fetch-with-timeout.server-BL1zZ7UJ.js",
+      "_github.server-CiCPbhra.js",
+      "_markdown.server-j4UBNgbo.js"
+    ]
+  },
+  "app/routes/talks/$slug.tsx?__react-router-build-client-route": {
+    "file": "assets/_slug-CAevDabE.js",
+    "name": "_slug",
+    "src": "app/routes/talks/$slug.tsx?__react-router-build-client-route",
+    "isEntry": true,
+    "imports": [
+      "_images-re7rojUo.js",
+      "_misc-FrBARr7d.js",
+      "_seo-4BdTaTzS.js"
+    ]
+  },
+  "app/routes/talks/_layout.tsx?__react-router-build-client-route": {
+    "file": "assets/_layout-hWCBZ8On.js",
+    "name": "_layout",
+    "src": "app/routes/talks/_layout.tsx?__react-router-build-client-route",
+    "isEntry": true,
+    "imports": [
+      "_button-Afykt1z-.js",
+      "_grid-Bsvu4qfo.js",
+      "_icons-M5kjgFpC.js",
+      "_course-section-CxtcjUTe.js",
+      "_hero-section-BMV7UOik.js",
+      "_tag-Bs3TtQGk.js",
+      "_typography-DDpAXXrz.js",
+      "_images-re7rojUo.js",
+      "_favorite-k_MShDQQ.js",
+      "_misc-react-C2uRIOc8.js",
+      "_external-links-C48RBC53.js",
+      "_seo-4BdTaTzS.js",
+      "_talks.server-BPtXW1Vn.js",
+      "_root-DlWt0BM5.js",
+      "_misc-FrBARr7d.js",
+      "_listify-DooNzvOm.js",
+      "_course-card-BJ7lfH9a.js",
+      "_theme-D1p3-T7X.js",
+      "_header-section-DFZoJrvW.js",
+      "_arrow-button-DdRHDpj_.js",
+      "_cache.server-2JABZFe3.js",
+      "app/utils/env.server.ts",
+      "app/utils/session.server.ts",
+      "app/utils/prisma.server.ts",
+      "app/utils/timing.server.ts",
+      "_github.server-CiCPbhra.js",
+      "_markdown.server-j4UBNgbo.js",
+      "_cloudinary-video-CwoAhjR_.js",
+      "_form-elements-D3OfaKUp.js",
+      "_promotification-v5y-pxqh.js",
+      "_spacer-CSktuGpg.js"
+    ]
+  },
+  "app/routes/testimonials.tsx?__react-router-build-client-route": {
+    "file": "assets/testimonials-6dMuKYdf.js",
+    "name": "testimonials",
+    "src": "app/routes/testimonials.tsx?__react-router-build-client-route",
+    "isEntry": true,
+    "imports": [
+      "_arrow-button-DdRHDpj_.js",
+      "_button-Afykt1z-.js",
+      "_typography-DDpAXXrz.js",
+      "_grid-Bsvu4qfo.js",
+      "_hero-section-BMV7UOik.js",
+      "_testimonial-card-C7C0WPVk.js",
+      "_spacer-CSktuGpg.js",
+      "_images-re7rojUo.js",
+      "_misc-FrBARr7d.js",
+      "_external-links-C48RBC53.js",
+      "_seo-4BdTaTzS.js",
+      "_testimonials.server-C1q15ty0.js",
+      "app/utils/timing.server.ts",
+      "_icons-M5kjgFpC.js",
+      "_misc-react-C2uRIOc8.js",
+      "_cache.server-2JABZFe3.js",
+      "app/utils/env.server.ts",
+      "app/utils/session.server.ts",
+      "app/utils/prisma.server.ts",
+      "_github.server-CiCPbhra.js",
+      "_markdown.server-j4UBNgbo.js"
+    ]
+  },
+  "app/routes/youtube.tsx?__react-router-build-client-route": {
+    "file": "assets/youtube-CgVRSBMI.js",
+    "name": "youtube",
+    "src": "app/routes/youtube.tsx?__react-router-build-client-route",
+    "isEntry": true,
+    "imports": [
+      "_fullscreen-yt-embed-W7rSb4jy.js",
+      "_grid-Bsvu4qfo.js",
+      "_root-DlWt0BM5.js",
+      "_icons-M5kjgFpC.js",
+      "_typography-DDpAXXrz.js",
+      "_favorite-k_MShDQQ.js",
+      "app/utils/env.server.ts",
+      "_misc-react-C2uRIOc8.js",
+      "_images-re7rojUo.js",
+      "_misc-FrBARr7d.js",
+      "_arrow-button-DdRHDpj_.js",
+      "_button-Afykt1z-.js",
+      "_cloudinary-video-CwoAhjR_.js",
+      "_theme-D1p3-T7X.js",
+      "_form-elements-D3OfaKUp.js",
+      "_external-links-C48RBC53.js",
+      "_promotification-v5y-pxqh.js",
+      "_spacer-CSktuGpg.js",
+      "_seo-4BdTaTzS.js",
+      "_header-section-DFZoJrvW.js",
+      "_hero-section-BMV7UOik.js"
+    ]
+  },
+  "app/utils/call-kent-audio-storage.server.ts": {
+    "file": "assets/call-kent-audio-storage.server-DbLw-p95.js",
+    "name": "call-kent-audio-storage.server",
+    "src": "app/utils/call-kent-audio-storage.server.ts",
+    "isDynamicEntry": true,
+    "imports": [
+      "app/utils/env.server.ts"
+    ]
+  },
+  "app/utils/client.server.ts": {
+    "file": "assets/client.server-C4R8WQy0.js",
+    "name": "client.server",
+    "src": "app/utils/client.server.ts",
+    "isDynamicEntry": true,
+    "imports": [
+      "app/utils/env.server.ts"
+    ]
+  },
+  "app/utils/env.server.ts": {
+    "file": "assets/env.server-ZY72TWmb.js",
+    "name": "env.server",
+    "src": "app/utils/env.server.ts",
+    "isDynamicEntry": true
+  },
+  "app/utils/litefs-js.server.ts": {
+    "file": "assets/litefs-js.server-BxbHJKcp.js",
+    "name": "litefs-js.server",
+    "src": "app/utils/litefs-js.server.ts",
+    "isDynamicEntry": true
+  },
+  "app/utils/login.server.ts": {
+    "file": "assets/login.server-DqbkhaVT.js",
+    "name": "login.server",
+    "src": "app/utils/login.server.ts",
+    "isDynamicEntry": true,
+    "imports": [
+      "app/utils/env.server.ts"
+    ]
+  },
+  "app/utils/not-found-suggestions.server.ts": {
+    "file": "assets/not-found-suggestions.server-B5TazJ9N.js",
+    "name": "not-found-suggestions.server",
+    "src": "app/utils/not-found-suggestions.server.ts",
+    "isDynamicEntry": true,
+    "imports": [
+      "_images-re7rojUo.js",
+      "_root-DlWt0BM5.js",
+      "_misc-FrBARr7d.js",
+      "_misc-react-C2uRIOc8.js",
+      "_icons-M5kjgFpC.js",
+      "_typography-DDpAXXrz.js",
+      "_arrow-button-DdRHDpj_.js",
+      "_button-Afykt1z-.js",
+      "_grid-Bsvu4qfo.js",
+      "_cloudinary-video-CwoAhjR_.js",
+      "_theme-D1p3-T7X.js",
+      "_form-elements-D3OfaKUp.js",
+      "_external-links-C48RBC53.js",
+      "_promotification-v5y-pxqh.js",
+      "_spacer-CSktuGpg.js",
+      "_seo-4BdTaTzS.js",
+      "_header-section-DFZoJrvW.js",
+      "_hero-section-BMV7UOik.js"
+    ]
+  },
+  "app/utils/podcast-latest-season.server.ts": {
+    "file": "assets/podcast-latest-season.server-8glmX2bg.js",
+    "name": "podcast-latest-season.server",
+    "src": "app/utils/podcast-latest-season.server.ts",
+    "isDynamicEntry": true,
+    "imports": [
+      "_abort-utils.server-Bx3f6jnJ.js",
+      "_cache.server-2JABZFe3.js",
+      "app/utils/env.server.ts",
+      "app/utils/session.server.ts",
+      "app/utils/prisma.server.ts",
+      "app/utils/timing.server.ts"
+    ],
+    "dynamicImports": [
+      "app/utils/simplecast.server.ts",
+      "app/utils/transistor.server.ts"
+    ]
+  },
+  "app/utils/prisma.server.ts": {
+    "file": "assets/prisma.server-D3ywbPCT.js",
+    "name": "prisma.server",
+    "src": "app/utils/prisma.server.ts",
+    "isDynamicEntry": true,
+    "imports": [
+      "app/utils/env.server.ts",
+      "app/utils/timing.server.ts"
+    ]
+  },
+  "app/utils/session.server.ts": {
+    "file": "assets/session.server-C6rao1fm.js",
+    "name": "session.server",
+    "src": "app/utils/session.server.ts",
+    "isDynamicEntry": true,
+    "imports": [
+      "app/utils/env.server.ts",
+      "app/utils/prisma.server.ts",
+      "app/utils/timing.server.ts"
+    ]
+  },
+  "app/utils/simplecast.server.ts": {
+    "file": "assets/simplecast.server-BZZtWPuB.js",
+    "name": "simplecast.server",
+    "src": "app/utils/simplecast.server.ts",
+    "isDynamicEntry": true,
+    "imports": [
+      "_abort-utils.server-Bx3f6jnJ.js",
+      "_cache.server-2JABZFe3.js",
+      "app/utils/env.server.ts",
+      "_fetch-with-timeout.server-BL1zZ7UJ.js",
+      "_markdown.server-j4UBNgbo.js",
+      "_misc-FrBARr7d.js",
+      "app/utils/session.server.ts",
+      "app/utils/prisma.server.ts",
+      "app/utils/timing.server.ts"
+    ]
+  },
+  "app/utils/theme.server.ts": {
+    "file": "assets/theme.server-C-tNN1ZW.js",
+    "name": "theme.server",
+    "src": "app/utils/theme.server.ts",
+    "isDynamicEntry": true
+  },
+  "app/utils/timing.server.ts": {
+    "file": "assets/timing.server-qK66_eiK.js",
+    "name": "timing.server",
+    "src": "app/utils/timing.server.ts",
+    "isDynamicEntry": true
+  },
+  "app/utils/transistor.server.ts": {
+    "file": "assets/transistor.server-CSUVcWMt.js",
+    "name": "transistor.server",
+    "src": "app/utils/transistor.server.ts",
+    "isDynamicEntry": true,
+    "imports": [
+      "_abort-utils.server-Bx3f6jnJ.js",
+      "_cache.server-2JABZFe3.js",
+      "_call-kent-BLqBomXF.js",
+      "app/utils/env.server.ts",
+      "_markdown.server-j4UBNgbo.js",
+      "app/utils/user-info.server.ts",
+      "app/utils/session.server.ts",
+      "app/utils/prisma.server.ts",
+      "app/utils/timing.server.ts",
+      "_images-re7rojUo.js",
+      "_misc-FrBARr7d.js",
+      "_kit.server-DZL11c9X.js",
+      "_discord.server-C7ZLZFlA.js",
+      "_fetch-with-timeout.server-BL1zZ7UJ.js",
+      "_misc-react-C2uRIOc8.js"
+    ]
+  },
+  "app/utils/user-info.server.ts": {
+    "file": "assets/user-info.server-kF1ZSfFC.js",
+    "name": "user-info.server",
+    "src": "app/utils/user-info.server.ts",
+    "isDynamicEntry": true,
+    "imports": [
+      "_images-re7rojUo.js",
+      "_kit.server-DZL11c9X.js",
+      "_cache.server-2JABZFe3.js",
+      "_discord.server-C7ZLZFlA.js",
+      "_fetch-with-timeout.server-BL1zZ7UJ.js",
+      "_misc-react-C2uRIOc8.js",
+      "_misc-FrBARr7d.js",
+      "app/utils/env.server.ts",
+      "app/utils/session.server.ts",
+      "app/utils/prisma.server.ts",
+      "app/utils/timing.server.ts"
+    ]
+  }
+}

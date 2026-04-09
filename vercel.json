@@ -1,0 +1,5 @@
+{
+  "installCommand": "npm install",
+  "buildCommand": "cd services/site && npm run build:router",
+  "outputDirectory": "services/site/build/client"
+}
